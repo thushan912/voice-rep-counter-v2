@@ -3,6 +3,7 @@ import { getCollection, getEntry, render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import BlogPostLayout from '../../../components/BlogPostLayout.astro';
 import { absoluteUrl } from '../../../i18n/routes';
+import { blogHeroImage } from '../../../utils/blogImage';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.locale === 'it' && !data.draft);
@@ -36,6 +37,10 @@ const alternates = [
   ...(enEquivalent ? [{ lang: 'en', href: absoluteUrl(`/blog/${enEquivalent.data.slug}/`) }] : []),
 ];
 
+const heroImage = blogHeroImage(post.data.heroImage, post.data.title);
+// Italian posts without their own hero fall back to the English hero for social previews.
+const socialImage = heroImage ?? blogHeroImage(enEquivalent?.data.heroImage, post.data.title);
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -46,6 +51,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: post.data.author },
   mainEntityOfPage: absoluteUrl(canonicalPath),
   inLanguage: 'it',
+  ...(socialImage ? { image: absoluteUrl(socialImage.src) } : {}),
 };
 
 const article = {
@@ -61,6 +67,7 @@ const xDefault = enEquivalent ? absoluteUrl(`/blog/${enEquivalent.data.slug}/`) 
   title={post.data.title}
   description={post.data.description}
   path={canonicalPath}
+  image={socialImage}
   article={article}
   jsonLd={jsonLd}
   hreflang={alternates}

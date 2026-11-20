@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import type { Locale } from '../data/site';
 import { getUI } from '../i18n/ui';
 import { localizedPath } from '../i18n/routes';
+import { blogHeroImage } from '../utils/blogImage';
 import { formatDate } from '../utils/formatDate';
 import Breadcrumbs from './Breadcrumbs.astro';
 import FinalCTA from './FinalCTA.astro';
@@ -26,6 +27,7 @@ const { locale, data, headings, relatedPosts } = Astro.props;
 const t = getUI(locale);
 const toc = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 const blogPath = localizedPath('/blog/', locale);
+const hero = blogHeroImage(data.heroImage, data.title);
 ---
 
 <article>
@@ -60,14 +62,14 @@ const blogPath = localizedPath('/blog/', locale);
   </div>
 
   {
-    data.heroImage && (
+    hero && (
       <div class="container-wide pt-10 sm:pt-12">
         <div class="showcase-media">
           <img
-            src={data.heroImage}
-            alt={data.title}
-            width={1672}
-            height={941}
+            src={hero.src}
+            alt={hero.alt}
+            width={hero.width}
+            height={hero.height}
             loading="eager"
             decoding="async"
             class="showcase-image"

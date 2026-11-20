@@ -3,6 +3,7 @@ import { getCollection, getEntry, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BlogPostLayout from '../../components/BlogPostLayout.astro';
 import { absoluteUrl } from '../../i18n/routes';
+import { blogHeroImage } from '../../utils/blogImage';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.locale === 'en' && !data.draft);
@@ -36,6 +37,8 @@ const alternates = [
   ...(itEquivalent ? [{ lang: 'it', href: absoluteUrl(`/it/blog/${itEquivalent.data.slug}/`) }] : []),
 ];
 
+const heroImage = blogHeroImage(post.data.heroImage, post.data.title);
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -46,6 +49,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: post.data.author },
   mainEntityOfPage: absoluteUrl(canonicalPath),
   inLanguage: 'en',
+  ...(heroImage ? { image: absoluteUrl(heroImage.src) } : {}),
 };
 
 const article = {
@@ -59,6 +63,7 @@ const article = {
   title={post.data.title}
   description={post.data.description}
   path={canonicalPath}
+  image={heroImage}
   article={article}
   jsonLd={jsonLd}
   hreflang={alternates}
