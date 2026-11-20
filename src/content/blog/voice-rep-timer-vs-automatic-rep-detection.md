@@ -12,6 +12,7 @@ draft: false
 translationKey: 'voice-timer-vs-detection'
 related:
   - 'how-to-pace-push-ups-with-a-spoken-count'
+  - 'how-to-count-workout-reps-hands-free'
 ---
 
 Two tools with similar-sounding names do very different things: a **voice rep timer** and **automatic rep detection**. Understanding the difference will help you pick the right tool and set the right expectations.

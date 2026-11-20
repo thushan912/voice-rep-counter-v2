@@ -12,6 +12,8 @@ draft: false
 translationKey: 'push-up-pacing'
 related:
   - 'voice-rep-timer-vs-automatic-rep-detection'
+  - 'how-to-count-workout-reps-hands-free'
+  - 'bodyweight-circuit-rep-rest-timers'
 ---
 
 Push-ups are a bodyweight staple, but keeping a steady rhythm while you also focus on form can be harder than it looks. A spoken count can take the mental counting off your plate so you can concentrate on the movement.
@@ -46,4 +48,4 @@ Create a separate **Rest Timer** session—for example 60 seconds—and place it
 
 A timer-paced count does not assess form or fatigue. Progress gradually, and stop if something hurts. If you have health concerns, speak to a qualified professional before starting a new routine.
 
-For more on how this differs from automatic detection, read [Voice rep timer vs automatic rep detection](/blog/voice-rep-timer-vs-automatic-rep-detection/).
+For more on how this differs from automatic detection, read [Voice rep timer vs automatic rep detection](/blog/voice-rep-timer-vs-automatic-rep-detection/). If you want a broader overview of keeping count without touching your phone, see [how to count workout reps hands-free](/blog/how-to-count-workout-reps-hands-free/).

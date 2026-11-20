@@ -9,6 +9,9 @@ tags: ['circuit', 'bodyweight', 'sequential workouts']
 author: 'Voice Rep Counter'
 heroImage: '/assets/blog/bodyweight-circuit-rep-rest-timers.webp'
 draft: false
+related:
+  - 'how-to-count-workout-reps-hands-free'
+  - 'how-to-pace-push-ups-with-a-spoken-count'
 ---
 
 A circuit does not have to be complicated. A handful of bodyweight movements, a rep target for each, and a timed rest between them is enough for a focused session. Voice Rep Counter lets you build that structure out of individual rep and rest sessions.
