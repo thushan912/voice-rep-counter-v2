@@ -32,9 +32,10 @@ const enEquivalent = allPosts.find(
 );
 
 const canonicalPath = `/it/blog/${post.data.slug}/`;
+const englishPath = enEquivalent ? `/blog/${enEquivalent.data.slug}/` : '/blog/';
 const alternates = [
   { lang: 'it', href: absoluteUrl(canonicalPath) },
-  ...(enEquivalent ? [{ lang: 'en', href: absoluteUrl(`/blog/${enEquivalent.data.slug}/`) }] : []),
+  ...(enEquivalent ? [{ lang: 'en', href: absoluteUrl(englishPath) }] : []),
 ];
 
 // Italian posts without their own hero reuse the English hero, both on-page and in social previews.
@@ -72,6 +73,7 @@ const xDefault = enEquivalent ? absoluteUrl(`/blog/${enEquivalent.data.slug}/`) 
   jsonLd={jsonLd}
   hreflang={alternates}
   xDefault={xDefault}
+  localeLinks={{ en: englishPath, it: canonicalPath }}
 >
   <BlogPostLayout
     locale="it"

@@ -7,9 +7,14 @@ import StoreBadges from './StoreBadges.astro';
 interface Props {
   locale: Locale;
   currentPath: string;
+  /**
+   * Optional per-locale targets for the language switcher. Used by pages whose
+   * localized counterpart has a different URL segment (e.g. translated blog posts).
+   */
+  localeLinks?: Partial<Record<Locale, string>>;
 }
 
-const { locale, currentPath } = Astro.props;
+const { locale, currentPath, localeLinks: overrides } = Astro.props;
 const t = getUI(locale);
 const home = homePath(locale);
 
@@ -22,8 +27,8 @@ const navItems = [
 ];
 
 const localeLinks = [
-  { code: 'en', label: 'EN', href: localizedPath(currentPath, 'en') },
-  { code: 'it', label: 'IT', href: localizedPath(currentPath, 'it') },
+  { code: 'en' as const, label: 'EN', href: overrides?.en ?? localizedPath(currentPath, 'en') },
+  { code: 'it' as const, label: 'IT', href: overrides?.it ?? localizedPath(currentPath, 'it') },
 ];
 
 function isActive(href: string): boolean {

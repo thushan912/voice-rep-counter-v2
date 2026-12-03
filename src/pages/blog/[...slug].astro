@@ -32,9 +32,10 @@ const itEquivalent = allPosts.find(
 );
 
 const canonicalPath = `/blog/${post.data.slug}/`;
+const italianPath = itEquivalent ? `/it/blog/${itEquivalent.data.slug}/` : '/it/blog/';
 const alternates = [
   { lang: 'en', href: absoluteUrl(canonicalPath) },
-  ...(itEquivalent ? [{ lang: 'it', href: absoluteUrl(`/it/blog/${itEquivalent.data.slug}/`) }] : []),
+  ...(itEquivalent ? [{ lang: 'it', href: absoluteUrl(italianPath) }] : []),
 ];
 
 const heroImage = blogHeroImage(post.data.heroImage, post.data.title);
@@ -68,6 +69,7 @@ const article = {
   jsonLd={jsonLd}
   hreflang={alternates}
   xDefault={absoluteUrl(canonicalPath)}
+  localeLinks={{ en: canonicalPath, it: italianPath }}
 >
   <BlogPostLayout
     locale="en"

@@ -18,9 +18,12 @@ interface Props {
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   hreflang?: HreflangAlternate[];
   xDefault?: string;
+  /** Explicit language-switcher targets when the localized URL is not a simple prefix swap. */
+  localeLinks?: Partial<Record<Locale, string>>;
 }
 
-const { locale, path, title, description, image, noindex, article, jsonLd, hreflang, xDefault } = Astro.props;
+const { locale, path, title, description, image, noindex, article, jsonLd, hreflang, xDefault, localeLinks } =
+  Astro.props;
 const t = getUI(locale);
 ---
 
@@ -46,7 +49,7 @@ const t = getUI(locale);
   </head>
   <body class="bg-bg text-ink antialiased">
     <a href="#main-content" class="skip-link">{t.skipToContent}</a>
-    <Header locale={locale} currentPath={path} />
+    <Header locale={locale} currentPath={path} localeLinks={localeLinks} />
     <main id="main-content">
       <slot />
     </main>
