@@ -8,6 +8,7 @@ category: 'Guide'
 tags: ['contatore ripetizioni vocale', 'timer vocale allenamento', 'conta ripetizioni palestra', 'timer recupero', 'allenamento a corpo libero']
 author: 'Voice Rep Counter'
 draft: false
+heroImage: '/assets/blog/voice-counter-app-for-workouts.webp'
 translationKey: 'voice-counter-app-for-workouts'
 related:
   - 'come-scandire-i-piegamenti-con-un-conteggio-vocale'

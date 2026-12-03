@@ -8,6 +8,7 @@ category: 'Guide'
 tags: ['piegamenti', 'conteggio vocale', 'ritmo']
 author: 'Voice Rep Counter'
 draft: false
+heroImage: '/assets/blog/how-to-pace-push-ups-with-a-spoken-count.webp'
 translationKey: 'push-up-pacing'
 related:
   - 'contatore-ripetizioni-vocale'

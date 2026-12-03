@@ -8,6 +8,7 @@ category: 'Approfondimenti'
 tags: ['conteggio vocale', 'approfondimento', 'rilevamento ripetizioni']
 author: 'Voice Rep Counter'
 draft: false
+heroImage: '/assets/blog/Voice%20rep%20timer-vs-automatic-rep-detection.webp'
 translationKey: 'voice-timer-vs-detection'
 related:
   - 'come-scandire-i-piegamenti-con-un-conteggio-vocale'
