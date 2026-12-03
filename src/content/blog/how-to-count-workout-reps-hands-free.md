@@ -13,7 +13,7 @@ translationKey: 'hands-free-rep-counting'
 related:
   - 'how-to-pace-push-ups-with-a-spoken-count'
   - 'voice-rep-timer-vs-automatic-rep-detection'
-  - 'bodyweight-circuit-rep-rest-timers'
+  - 'voice-counter-app-for-workouts'
 ---
 
 You're halfway through a set of squats when you forget whether you're on rep eight or nine. You glance at your phone, try to remember the number, and lose your rhythm. It happens during home workouts, at the gym, and especially when you move between exercises and rest periods.
@@ -150,5 +150,7 @@ Background audio support is configured, but behavior can vary across devices and
 You don't need a complicated workout plan to try hands-free counting. Choose one familiar exercise, save a repetition target, and set a comfortable interval between spoken numbers. Once that feels natural, add a rest timer or sequence a few sessions together.
 
 The purpose of Voice Rep Counter is simple: **you choose the pace, and the app says each count out loud**. That leaves you with fewer reasons to pick up your phone in the middle of a set.
+
+For five ready-made configurations—push-ups, squats, rest, plank, and a full circuit—see [voice counter app setups for workouts](/blog/voice-counter-app-for-workouts/).
 
 **Try Voice Rep Counter:** [Download for Android on Google Play](https://play.google.com/store/apps/details?id=com.voiceRepCounter.app) or [download for iPhone on the App Store](https://apps.apple.com/it/app/voice-rep-counter-coach/id6757661700).

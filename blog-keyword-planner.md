@@ -7,8 +7,8 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 > trying to answer the **same question** for the same audience, because those pages compete with
 > each other in the same SERP. Keyword overlap is normal; intent overlap is cannibalisation.
 
-- **Last updated:** 2026-11-20
-- **Published:** 5 EN + 2 IT posts
+- **Last updated:** 2026-12-03
+- **Published:** 6 EN + 3 IT posts
 - **Content folder:** `src/content/blog/`
 - **Image folder:** `public/assets/blog/`
 - **Draft inbox:** `blog-draft/`
@@ -26,6 +26,7 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 | 3 | [`how-long-to-rest-between-workout-sets`](src/content/blog/how-long-to-rest-between-workout-sets.md) | How long should you rest between workout sets? | *How long should rest between sets be?* (informational, protocol) | how long to rest between sets | rest interval between sets, workout recovery time, rest period for strength training, rest timer app | `/assets/blog/how-long-to-rest-between-workout-sets.webp` | 2026-11-06 |
 | 4 | [`voice-rep-timer-vs-automatic-rep-detection`](src/content/blog/voice-rep-timer-vs-automatic-rep-detection.md) | Voice rep timer vs automatic rep detection: what's the difference? | *What is the difference between a voice timer and automatic rep detection?* (comparison) | voice rep timer vs automatic rep detection | automatic rep counter, rep detection app, camera rep counting, does voice rep counter detect reps | `/assets/blog/Voice rep timer-vs-automatic-rep-detection.webp` | 2026-11-07 |
 | 5 | [`how-to-count-workout-reps-hands-free`](src/content/blog/how-to-count-workout-reps-hands-free.md) | How to count workout reps without looking at your phone (hands-free guide) | *How do I count reps without touching or looking at my phone?* (flagship how-to) | how to count workout reps without looking at your phone | hands-free rep counter, voice counter app, workout rep counter, count reps out loud, spoken rep timer, voice-guided workout | `/assets/blog/count-workout-reps-hands-free.webp` | 2026-11-20 |
+| 6 | [`voice-counter-app-for-workouts`](src/content/blog/voice-counter-app-for-workouts.md) | Voice counter app for workouts: 5 rep and rest timer setups | *What concrete sessions can I build in a voice counter app?* (setup catalogue across exercise types) | voice counter app for workouts | voice counter app, spoken repetition timer, workout rest timer, bodyweight workout, plank timer, squat rep timer | `/assets/blog/voice-counter-app-for-workouts.webp` | 2026-12-03 |
 
 ### Italian (`locale: it`)
 
@@ -33,8 +34,9 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 |---|------|-------|----------------|-----------------|-----------------|------|
 | 1 | [`come-scandire-i-piegamenti-con-un-conteggio-vocale`](src/content/blog/come-scandire-i-piegamenti-con-un-conteggio-vocale.md) | Come scandire i piegamenti con un conteggio vocale | *Come mantengo una cadenza vocale regolare nei piegamenti?* | come scandire i piegamenti con un conteggio vocale | `push-up-pacing` | 2026-11-05 |
 | 2 | [`timer-vocale-vs-rilevamento-automatico`](src/content/blog/timer-vocale-vs-rilevamento-automatico.md) | Timer vocale vs rilevamento automatico delle ripetizioni: qual è la differenza? | *Qual è la differenza tra timer vocale e rilevamento automatico?* | timer vocale vs rilevamento automatico | `voice-timer-vs-detection` | 2026-11-07 |
+| 3 | [`contatore-ripetizioni-vocale`](src/content/blog/contatore-ripetizioni-vocale.md) | Contatore di ripetizioni vocale: 5 esempi per allenarti | *Quali sessioni posso creare con un contatore di ripetizioni vocale?* | contatore ripetizioni vocale | `voice-counter-app-for-workouts` | 2026-12-03 |
 
-> IT posts 1–2 are translations of EN #1 and EN #4 (shared `translationKey`). Keep them aligned when the EN post changes. A translated pair counts as **one** intent, served in two languages — never as two separate articles in the plan.
+> IT posts are translations of EN posts (shared `translationKey`): IT 1 ↔ EN 1, IT 2 ↔ EN 4, IT 3 ↔ EN 6. Keep them aligned when the EN post changes. A translated pair counts as **one** intent, served in two languages — never as two separate articles in the plan. IT 3 has no hero of its own; its social image falls back to the EN hero via the `translationKey`.
 
 ---
 
@@ -57,6 +59,7 @@ Every indexable page owns **one** search intent. The keyword column is where tha
 | `/blog/how-long-to-rest-between-workout-sets/` | Rest duration guidance | how long to rest between sets | how to structure a circuit, timer feature detail |
 | `/blog/voice-rep-timer-vs-automatic-rep-detection/` | Tool comparison / expectation setting | voice rep timer vs automatic rep detection | rep-counting basics |
 | `/blog/bodyweight-circuit-rep-rest-timers/` | Multi-exercise circuit structure | bodyweight circuit with rep and rest timers | rest-duration science, single-exercise pacing |
+| `/blog/voice-counter-app-for-workouts/` | Setup catalogue: what to build in the app across exercise types | voice counter app for workouts, app setups for push-ups/squats/rest/plank | the *why* of pacing, rest-duration science, single-exercise deep dive (owners: blog 1, 3) |
 
 **Overlap that is fine:** "voice rep counter app", "spoken rep timer", "hands-free workout", "rest timer" can appear in many posts. Those are supporting phrases.
 
@@ -71,16 +74,16 @@ Each idea owns an intent that no page currently answers. Priority is provisional
 | Priority | Idea | Primary intent | Suggested primary keyword | Why it is not a duplicate |
 |----------|------|----------------|---------------------------|---------------------------|
 | 1 | Screen-off / locked-phone counting | *Does the count keep going when my screen is off?* | rep timer with screen off | Device-behaviour question only answered in a blog FAQ today; no page owns it |
-| 2 | Timed holds (plank, wall sit) | *How do I time a hold without watching the screen?* | plank timer with voice countdown | Cardio/hold timing, not rep counting; distinct from push-up pacing |
-| 3 | Sit-ups / crunches | *How do I count sit-ups without counting in my head?* | how to count sit-ups without counting in your head | New exercise; complements push-up post without repeating it |
-| 4 | Offline + privacy / local data | *What does the app store, and does it work offline?* | does a workout app work offline | Privacy/local-history angle, not rep-counting basics |
-| 5 | Home-workout setup | *How do I run a workout at home without a gym or phone in hand?* | voice rep counter for home workouts | Space/setup context, different search population from the flagship guide |
-| 6 | Beginner 3-day plan | *What is a simple beginner bodyweight plan I can follow?* | beginner bodyweight workout plan with timers | Program-level intent; links out to the circuit post |
-| 7 | Tracking sets and reps habit | *How do I track sets and reps consistently?* | how to track sets and reps in a workout | Tracking habit, deliberately *not* automatic detection |
-| 8 | IT: hands-free counting | Italian localisation of blog #5 | contare le ripetizioni senza guardare il telefono | New language, same intent as EN #5 (uses its own `translationKey`) |
-| 9 | IT: circuit with timers | Italian localisation of blog #2 | circuito a corpo libero con timer | New language, same intent as EN #2 |
+| 2 | Sit-ups / crunches | *How do I count sit-ups without counting in my head?* | how to count sit-ups without counting in your head | New exercise; complements push-up post without repeating it |
+| 3 | Offline + privacy / local data | *What does the app store, and does it work offline?* | does a workout app work offline | Privacy/local-history angle, not rep-counting basics |
+| 4 | Home-workout setup | *How do I run a workout at home without a gym or phone in hand?* | voice rep counter for home workouts | Space/setup context, different search population from the flagship guide |
+| 5 | Beginner 3-day plan | *What is a simple beginner bodyweight plan I can follow?* | beginner bodyweight workout plan with timers | Program-level intent; links out to the circuit post |
+| 6 | Tracking sets and reps habit | *How do I track sets and reps consistently?* | how to track sets and reps in a workout | Tracking habit, deliberately *not* automatic detection |
+| 7 | IT: hands-free counting | Italian localisation of blog #5 | contare le ripetizioni senza guardare il telefono | New language, same intent as EN #5 (uses its own `translationKey`) |
+| 8 | IT: circuit with timers | Italian localisation of blog #2 | circuito a corpo libero con timer | New language, same intent as EN #2 |
+| — | ~~Timed holds (plank, wall sit)~~ | merged into blog #6, setup 4 | — | A standalone post would now compete with blog #6; only revive it with a clearly different intent (e.g. wall-sit programming) |
 
-**Intents already taken — do not create another page for these:** hands-free counting basics, push-up cadence, rest duration between sets, voice timer vs automatic detection, bodyweight circuit structure.
+**Intents already taken — do not create another page for these:** hands-free counting basics, voice counter app setup catalogue (push-ups / squats / rest / plank / circuit), push-up cadence, rest duration between sets, voice timer vs automatic detection, bodyweight circuit structure.
 
 ---
 

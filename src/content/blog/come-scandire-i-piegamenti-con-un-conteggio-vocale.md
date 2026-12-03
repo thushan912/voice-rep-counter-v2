@@ -10,6 +10,7 @@ author: 'Voice Rep Counter'
 draft: false
 translationKey: 'push-up-pacing'
 related:
+  - 'contatore-ripetizioni-vocale'
   - 'timer-vocale-vs-rilevamento-automatico'
 ---
 
