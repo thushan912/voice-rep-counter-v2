@@ -29,3 +29,7 @@ pnpm-debug.log*
 
 # generated screenshots
 screenshots/
+
+# draft artwork stays local
+blog-draft/*.webp
+blog-draft/*.png
