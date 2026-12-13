@@ -7,7 +7,7 @@ date: '2026-12-13'
 category: 'Guide'
 tags: ['intervallo conteggio ripetizioni', 'contatore ripetizioni vocale', 'ritmo allenamento', 'tempo ripetizioni', 'app conteggio ripetizioni']
 author: 'Voice Rep Counter'
-heroImage: '/assets/blog/rep-counting-interval.webp'
+heroImage: '/assets/blog/spoken-rep-counting-workout-tempo.webp'
 draft: false
 translationKey: 'rep-counting-interval'
 related:
@@ -89,6 +89,8 @@ Sono esempi di configurazione, non indicazioni di allenamento. Il fattore decisi
 
 Tre secondi tra i numeri è un valore di partenza pratico per i piegamenti, perché lascia spazio a una discesa controllata e alla spinta. La guida [Ritmo vocale per i piegamenti](/it/exercises/push-up-rep-pacer/) mostra la configurazione della sessione. Se esegui piegamenti volutamente lenti, passa a 4 secondi; se lavori su un ritmo più rapido, il passo successivo è 2 secondi.
 
+![Sessione piegamenti in Voice Rep Counter con conteggio vocale a 12 e intervallo impostato a 3 secondi, con scorciatoie 2s, 3s e 4s](/assets/blog/voice-rep-counter-push-up-interval.webp)
+
 ### Squat: 4 secondi
 
 Gli squat hanno spesso una discesa più lunga, quindi un intervallo di 4 secondi si adatta meglio di 3. La guida [Timer vocale per gli squat](/it/exercises/squat-rep-timer/) descrive la configurazione specifica. Se fai squat a corpo libero molto rapidi, 3 secondi può essere il punto di partenza migliore.
@@ -109,8 +111,6 @@ Il metodo resta lo stesso: cronometra una ripetizione, imposta l’intervallo vi
 - **Velocità della voce** = quanto rapidamente viene pronunciato il numero.
 
 Se i numeri sembrano tagliati o la voce non finisce prima del numero successivo, accorciare l’intervallo è la soluzione sbagliata. O allunghi l’intervallo, oppure regoli la velocità di pronuncia nelle [impostazioni vocali](/it/features/voice-settings/). Una voce lenta con un intervallo di 1 secondo suonerà sempre affollata, in qualsiasi ordine si impostino i valori.
-
-![Impostazioni TTS di Voice Rep Counter con anteprima, lingua, velocità di pronuncia, tono, volume, feedback aptico e audio ducking](/assets/blog/voice-settings-tts.webp)
 
 La schermata delle impostazioni vocali contiene anche lingua, tono, volume, feedback aptico e audio ducking. Queste opzioni cambiano *come* suona il conteggio; solo l’intervallo cambia *quando* arriva.
 

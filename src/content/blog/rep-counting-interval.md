@@ -7,7 +7,7 @@ date: '2026-12-13'
 category: 'Guides'
 tags: ['rep counting interval', 'voice rep counter', 'spoken rep count', 'workout tempo', 'rep counter app']
 author: 'Voice Rep Counter'
-heroImage: '/assets/blog/rep-counting-interval.webp'
+heroImage: '/assets/blog/spoken-rep-counting-workout-tempo.webp'
 draft: false
 translationKey: 'rep-counting-interval'
 related:
@@ -89,6 +89,8 @@ These are configuration examples, not training advice. Your own comfortable pace
 
 Three seconds between numbers is a practical default for push-ups because it leaves room for a controlled lowering phase and a press. The [push-up rep pacing guide](/exercises/push-up-rep-pacer/) walks through the session setup. If your push-ups are deliberately slow, move to 4 seconds; if you are working on a quicker rhythm, 2 seconds is the next step down.
 
+![Voice Rep Counter push-up session showing the spoken count at 12 with the interval set to 3 seconds and 2s, 3s and 4s shortcuts](/assets/blog/voice-rep-counter-push-up-interval.webp)
+
 ### Squats: 4 seconds
 
 Squats often involve a longer descent, so a 4-second interval frequently fits better than 3. The [squat rep timer guide](/exercises/squat-rep-timer/) covers the exercise-specific configuration. If your squats are fast bodyweight reps, 3 seconds may be the better start.
@@ -109,8 +111,6 @@ This is the most common source of confusion, and it is worth stating plainly:
 - **Speech rate** = how quickly the voice pronounces the number it is announcing.
 
 If numbers sound clipped or the voice does not finish before the next one begins, shortening the interval is the wrong fix. Either lengthen the interval or adjust the speech rate in the [voice settings](/features/voice-settings/). A slow speech rate with a 1-second interval will always sound crowded, no matter how the setting is reordered.
-
-![Voice Rep Counter TTS settings showing preview, language, speech rate, pitch, volume, haptic feedback, and audio ducking options](/assets/blog/voice-settings-tts.webp)
 
 The voice settings screen also holds language, pitch, volume, haptic feedback, and audio ducking. Those change *how* the count sounds; only the interval changes *when* it happens.
 
