@@ -11,9 +11,9 @@ heroImage: '/assets/blog/how-to-pace-push-ups-with-a-spoken-count.webp'
 draft: false
 translationKey: 'push-up-pacing'
 related:
+  - 'rep-counting-interval'
   - 'voice-rep-timer-vs-automatic-rep-detection'
   - 'how-to-count-workout-reps-hands-free'
-  - 'bodyweight-circuit-rep-rest-timers'
 ---
 
 Push-ups are a bodyweight staple, but keeping a steady rhythm while you also focus on form can be harder than it looks. A spoken count can take the mental counting off your plate so you can concentrate on the movement.
@@ -32,7 +32,7 @@ Voice Rep Counter is a timer-based pacer: it speaks a number on a schedule you d
 4. Choose **3 seconds** between numbers.
 5. Press **Start** and follow the spoken count.
 
-Three seconds between numbers is a reasonable starting point, but there is no universal correct value. If the pace feels too fast, raise the interval; if it feels too slow, lower it. The point is to find a cadence you can sustain with good form.
+Three seconds between numbers is a reasonable starting point, but there is no universal correct value. If the pace feels too fast, raise the interval; if it feels too slow, lower it. The point is to find a cadence you can sustain with good form. For a full method, see [how to choose the right rep counting interval](/blog/rep-counting-interval/).
 
 ## How to use the count
 

@@ -11,9 +11,9 @@ heroImage: '/assets/blog/voice-counter-app-for-workouts.webp'
 draft: false
 translationKey: 'voice-counter-app-for-workouts'
 related:
+  - 'rep-counting-interval'
   - 'how-to-count-workout-reps-hands-free'
   - 'how-to-pace-push-ups-with-a-spoken-count'
-  - 'bodyweight-circuit-rep-rest-timers'
 ---
 
 Want to exercise without looking at your phone after every repetition? A **voice counter app for workouts** can give you an audible rhythm: choose how many reps you want, set the time between numbers, and follow the spoken count while you move.
@@ -52,7 +52,7 @@ For an exercise-specific walkthrough, see [Voice-guided push-up rep pacing](/exe
 
 Create another **Reps Counter** session named `Squats`, set **12 repetitions**, and choose **4 seconds** between spoken numbers. This gives you a different pace from the push-up session without changing the app's global settings.
 
-The useful idea here is **per-session pacing**: two exercises can have different targets and intervals. If 4 seconds doesn't suit your movement, change the interval rather than forcing the exercise to match a preset.
+The useful idea here is **per-session pacing**: two exercises can have different targets and intervals. If 4 seconds doesn't suit your movement, change the interval rather than forcing the exercise to match a preset. Not sure which value to start with? Read [how to choose the right rep counting interval](/blog/rep-counting-interval/).
 
 The app doesn't judge squat depth, posture, or technique. It simply announces the count you configured.
 

@@ -11,6 +11,7 @@ draft: false
 heroImage: '/assets/blog/voice-counter-app-for-workouts.webp'
 translationKey: 'voice-counter-app-for-workouts'
 related:
+  - 'intervallo-conteggio-ripetizioni'
   - 'come-scandire-i-piegamenti-con-un-conteggio-vocale'
   - 'timer-vocale-vs-rilevamento-automatico'
 ---
@@ -49,7 +50,7 @@ L'app fornisce il **ritmo**, non una valutazione dell'esercizio: non può verifi
 
 Crea un'altra sessione **Reps Counter**, chiamala `Squat`, imposta **12 ripetizioni** e scegli **4 secondi** tra i conteggi.
 
-Il vantaggio è poter usare **intervalli diversi per esercizi diversi**. Non devi affidarti allo stesso ritmo per tutta la routine: ogni sessione può avere il proprio obiettivo e la propria cadenza.
+Il vantaggio è poter usare **intervalli diversi per esercizi diversi**. Non devi affidarti allo stesso ritmo per tutta la routine: ogni sessione può avere il proprio obiettivo e la propria cadenza. Se non sai da quale valore partire, leggi [come scegliere l’intervallo giusto per contare le ripetizioni](/it/blog/intervallo-conteggio-ripetizioni/).
 
 Se l'intervallo non si adatta al movimento, cambialo. Il timer non misura profondità, postura o qualità dello squat.
 

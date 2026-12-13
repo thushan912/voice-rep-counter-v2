@@ -11,8 +11,8 @@ draft: false
 heroImage: '/assets/blog/how-to-pace-push-ups-with-a-spoken-count.webp'
 translationKey: 'push-up-pacing'
 related:
+  - 'intervallo-conteggio-ripetizioni'
   - 'contatore-ripetizioni-vocale'
-  - 'timer-vocale-vs-rilevamento-automatico'
 ---
 
 I piegamenti sono un classico a corpo libero, ma mantenere un ritmo costante mentre ti concentri anche sulla forma può essere più difficile di quanto sembri. Un conteggio vocale toglie il conteggio mentale, così puoi concentrarti sul movimento.
@@ -31,7 +31,7 @@ Voice Rep Counter è un timer: pronuncia un numero secondo un programma che defi
 4. Scegli **3 secondi** tra i numeri.
 5. Premi **Start** e segui il conteggio vocale.
 
-Tre secondi tra i numeri sono un punto di partenza ragionevole, ma non esiste un valore universale. Se il ritmo è troppo veloce, aumenta l’intervallo; se è troppo lento, riducilo. L’obiettivo è trovare una cadenza sostenibile con una buona forma.
+Tre secondi tra i numeri sono un punto di partenza ragionevole, ma non esiste un valore universale. Se il ritmo è troppo veloce, aumenta l’intervallo; se è troppo lento, riducilo. L’obiettivo è trovare una cadenza sostenibile con una buona forma. Per il metodo completo, leggi [come scegliere l’intervallo giusto per contare le ripetizioni](/it/blog/intervallo-conteggio-ripetizioni/).
 
 ## Come usare il conteggio
 
