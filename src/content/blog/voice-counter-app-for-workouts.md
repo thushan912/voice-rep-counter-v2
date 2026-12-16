@@ -92,7 +92,7 @@ Create or select the sessions, put them in the order you want, and organize them
 
 **Important:** Sequential playback follows the app's current group and playback-scope rules. It does *not* guarantee that all categories are automatically combined into one universal playlist. Check the order and scope before starting your circuit.
 
-For the full explanation, see [Play your workout sessions in sequence](/features/sequential-workouts/).
+For the full explanation, see [Play your workout sessions in sequence](/features/sequential-workouts/), and the step-by-step guide [How to enable sequential playback](/blog/how-to-enable-sequential-playback/).
 
 ## How to create a voice-counting session
 

@@ -90,7 +90,7 @@ Disponi le sessioni nell'ordine desiderato e organizzale nel gruppo appropriato.
 
 **Attenzione:** la riproduzione segue le regole dell'app relative a gruppi e sessioni. Non significa che tutte le categorie vengano sempre unite automaticamente in un'unica playlist. Controlla l'ordine prima di avviare il circuito.
 
-Puoi approfondire nella pagina [Allenamenti e sessioni in sequenza](/it/features/sequential-workouts/).
+Puoi approfondire nella pagina [Allenamenti e sessioni in sequenza](/it/features/sequential-workouts/) e nella guida passo passo [Come attivare la riproduzione sequenziale](/it/blog/come-attivare-riproduzione-sequenziale/).
 
 ## Come impostare il conteggio vocale nell'app
 

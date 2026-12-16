@@ -55,4 +55,4 @@ Each session is saved locally, so you can reuse the circuit next time without re
 
 Voice Rep Counter paces by time and spoken counts. It does not detect completed reps or evaluate form. If an exercise does not feel right, stop, adjust, and resume when you are ready.
 
-For a closer look at the sequencing feature, see [Play your workout sessions in sequence](/features/sequential-workouts/).
+For a closer look at the sequencing feature, see [Play your workout sessions in sequence](/features/sequential-workouts/) and the step-by-step guide [How to enable sequential playback](/blog/how-to-enable-sequential-playback/).
