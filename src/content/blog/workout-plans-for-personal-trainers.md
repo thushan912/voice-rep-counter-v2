@@ -22,13 +22,39 @@ That distinction can be useful for coaches as well as people training on their o
 
 ## What the coach does—and what the app does
 
-| A personal trainer is responsible for | Voice Rep Counter can help with |
-| --- | --- |
-| Assessing a client's goals, ability, and limitations | Speaking a scheduled number at a chosen interval |
-| Selecting exercises and deciding how much work is appropriate | Keeping a configurable target count for a rep session |
-| Watching form and adjusting technique | Playing an audible rest timer and final countdown |
-| Deciding when to increase, decrease, or stop training | Saving, grouping, and reusing configured sessions |
-| Providing feedback, motivation, and supervision | Moving through supported session sequences when enabled |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Responsibilities: a personal trainer compared with what Voice Rep Counter can help with</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">A personal trainer is responsible for</th>
+        <th scope="col" role="columnheader">Voice Rep Counter can help with</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="A personal trainer is responsible for">Assessing a client's goals, ability, and limitations</td>
+        <td role="cell" data-label="Voice Rep Counter can help with">Speaking a scheduled number at a chosen interval</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="A personal trainer is responsible for">Selecting exercises and deciding how much work is appropriate</td>
+        <td role="cell" data-label="Voice Rep Counter can help with">Keeping a configurable target count for a rep session</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="A personal trainer is responsible for">Watching form and adjusting technique</td>
+        <td role="cell" data-label="Voice Rep Counter can help with">Playing an audible rest timer and final countdown</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="A personal trainer is responsible for">Deciding when to increase, decrease, or stop training</td>
+        <td role="cell" data-label="Voice Rep Counter can help with">Saving, grouping, and reusing configured sessions</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="A personal trainer is responsible for">Providing feedback, motivation, and supervision</td>
+        <td role="cell" data-label="Voice Rep Counter can help with">Moving through supported session sequences when enabled</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **The app does not detect completed repetitions, monitor a person's movement, or judge technique.** If the setting says three seconds between numbers, it announces a number every three seconds even if the client has not completed a repetition.
 
@@ -40,13 +66,45 @@ Voice Rep Counter lets you create **Reps Counter** sessions with a name, target 
 
 For example, a trainer might prepare these *illustrative configurations*:
 
-| Session | Example setup | Purpose |
-| --- | --- | --- |
-| Push-ups | 10 spoken counts, 3 seconds apart | Give a steady audible pace |
-| Recovery | 60-second Rest Timer | Mark the break between sessions |
-| Squats | 12 spoken counts, 4 seconds apart | Use a different cadence for another movement |
-| Recovery | 60-second Rest Timer | Signal the end of the break |
-| Plank | 45-second timed session | Time a hold instead of counting repetitions |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Illustrative session configurations for a coached routine</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Session</th>
+        <th scope="col" role="columnheader">Example setup</th>
+        <th scope="col" role="columnheader">Purpose</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="Session">Push-ups</td>
+        <td role="cell" data-label="Example setup">10 spoken counts, 3 seconds apart</td>
+        <td role="cell" data-label="Purpose">Give a steady audible pace</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Session">Recovery</td>
+        <td role="cell" data-label="Example setup">60-second Rest Timer</td>
+        <td role="cell" data-label="Purpose">Mark the break between sessions</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Session">Squats</td>
+        <td role="cell" data-label="Example setup">12 spoken counts, 4 seconds apart</td>
+        <td role="cell" data-label="Purpose">Use a different cadence for another movement</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Session">Recovery</td>
+        <td role="cell" data-label="Example setup">60-second Rest Timer</td>
+        <td role="cell" data-label="Purpose">Signal the end of the break</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Session">Plank</td>
+        <td role="cell" data-label="Example setup">45-second timed session</td>
+        <td role="cell" data-label="Purpose">Time a hold instead of counting repetitions</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 These numbers are **examples of app settings, not an exercise prescription**. The coach chooses what is appropriate for the client and can change it whenever needed.
 
@@ -76,6 +134,43 @@ A straightforward workflow is:
 **Important limitations:** This is manual file transfer, not built-in coach-to-client messaging or live synchronization. A JSON export is a backup of configured templates—not an automatically generated training plan, cloud account, or live shared schedule. Check exactly which sessions are included in an export, and test the import workflow before distributing a plan. Back up any existing local sessions before importing another file.
 
 If five clients are assigned the same suitable routine, the trainer can share the same tested file with them. If clients need different routines, the trainer should prepare and verify the appropriate template set for each client. The app does not decide which plan is suitable.
+
+The table below summarises what this manual workflow supports and what it does not:
+
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Reusing and sharing session templates with different clients: manual workflow and limitations</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Sharing scenario</th>
+        <th scope="col" role="columnheader">What the trainer can do manually</th>
+        <th scope="col" role="columnheader">What the app does not do</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="Sharing scenario">One routine for several clients</td>
+        <td role="cell" data-label="What the trainer can do manually">Export one tested JSON session-template backup and send the same file to each client for manual import.</td>
+        <td role="cell" data-label="What the app does not do">No built-in sharing, client accounts, or automatic plan assignment.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sharing scenario">A different routine for each client</td>
+        <td role="cell" data-label="What the trainer can do manually">Prepare and export a separate JSON backup for each client's plan.</td>
+        <td role="cell" data-label="What the app does not do">The app does not generate or assign personalised plans to client accounts.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sharing scenario">Changing a routine later</td>
+        <td role="cell" data-label="What the trainer can do manually">Edit or duplicate the sessions, export an updated JSON file, and send it again.</td>
+        <td role="cell" data-label="What the app does not do">No live synchronisation: each client must import the new file on their device.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sharing scenario">Checking what a client completed</td>
+        <td role="cell" data-label="What the trainer can do manually">The trainer can only review what is visible on the client's device during the session.</td>
+        <td role="cell" data-label="What the app does not do">Completed-session history stays local; JSON backups contain session templates, not completed history.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Learn more about [workout history and JSON backups](/features/workout-history/).
 

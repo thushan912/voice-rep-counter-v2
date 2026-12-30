@@ -22,13 +22,39 @@ Questo può essere utile sia in palestra sia durante gli allenamenti a casa. Il 
 
 ## Che cosa fa il personal trainer e che cosa fa l'app
 
-| Il personal trainer | Voice Rep Counter |
-| --- | --- |
-| Valuta obiettivi, capacità e limiti della persona | Pronuncia i numeri a intervalli prestabiliti |
-| Sceglie esercizi, serie e carichi adeguati | Gestisce un numero di annunci impostato per la sessione |
-| Osserva la tecnica e corregge i movimenti | Segnala il recupero con timer e conto alla rovescia finale |
-| Decide quando modificare o interrompere una serie | Salva, raggruppa e riutilizza le sessioni |
-| Segue e motiva il cliente | Riproduce sequenze di sessioni supportate, se abilitate |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Responsabilità: personal trainer e Voice Rep Counter a confronto</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Il personal trainer</th>
+        <th scope="col" role="columnheader">Voice Rep Counter</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="Il personal trainer">Valuta obiettivi, capacità e limiti della persona</td>
+        <td role="cell" data-label="Voice Rep Counter">Pronuncia i numeri a intervalli prestabiliti</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Il personal trainer">Sceglie esercizi, serie e carichi adeguati</td>
+        <td role="cell" data-label="Voice Rep Counter">Gestisce un numero di annunci impostato per la sessione</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Il personal trainer">Osserva la tecnica e corregge i movimenti</td>
+        <td role="cell" data-label="Voice Rep Counter">Segnala il recupero con timer e conto alla rovescia finale</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Il personal trainer">Decide quando modificare o interrompere una serie</td>
+        <td role="cell" data-label="Voice Rep Counter">Salva, raggruppa e riutilizza le sessioni</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Il personal trainer">Segue e motiva il cliente</td>
+        <td role="cell" data-label="Voice Rep Counter">Riproduce sequenze di sessioni supportate, se abilitate</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **L'app non riconosce le ripetizioni effettivamente eseguite e non controlla la postura.** Se viene impostato un intervallo di tre secondi, annuncia il numero successivo dopo tre secondi anche se il movimento precedente non è stato completato.
 
@@ -40,13 +66,45 @@ Con Voice Rep Counter puoi creare sessioni **Reps Counter** indicando nome, nume
 
 Ecco un esempio puramente illustrativo:
 
-| Sessione | Configurazione di esempio | Utilizzo |
-| --- | --- | --- |
-| Piegamenti | 10 conteggi, ogni 3 secondi | Mantenere un riferimento vocale regolare |
-| Recupero | Timer da 60 secondi | Segnalare la pausa |
-| Squat | 12 conteggi, ogni 4 secondi | Utilizzare un ritmo differente |
-| Recupero | Timer da 60 secondi | Prepararsi alla sessione successiva |
-| Plank | Sessione a tempo da 45 secondi | Misurare una tenuta, senza contare ripetizioni |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Esempio illustrativo di configurazione delle sessioni per una routine guidata</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Sessione</th>
+        <th scope="col" role="columnheader">Configurazione di esempio</th>
+        <th scope="col" role="columnheader">Utilizzo</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="Sessione">Piegamenti</td>
+        <td role="cell" data-label="Configurazione di esempio">10 conteggi, ogni 3 secondi</td>
+        <td role="cell" data-label="Utilizzo">Mantenere un riferimento vocale regolare</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sessione">Recupero</td>
+        <td role="cell" data-label="Configurazione di esempio">Timer da 60 secondi</td>
+        <td role="cell" data-label="Utilizzo">Segnalare la pausa</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sessione">Squat</td>
+        <td role="cell" data-label="Configurazione di esempio">12 conteggi, ogni 4 secondi</td>
+        <td role="cell" data-label="Utilizzo">Utilizzare un ritmo differente</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sessione">Recupero</td>
+        <td role="cell" data-label="Configurazione di esempio">Timer da 60 secondi</td>
+        <td role="cell" data-label="Utilizzo">Prepararsi alla sessione successiva</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Sessione">Plank</td>
+        <td role="cell" data-label="Configurazione di esempio">Sessione a tempo da 45 secondi</td>
+        <td role="cell" data-label="Utilizzo">Misurare una tenuta, senza contare ripetizioni</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **Non è una scheda di allenamento prescritta dall'app.** I valori sono esempi delle impostazioni disponibili. Il personal trainer sceglie quelli adatti alla persona e li aggiorna se necessario.
 
@@ -76,6 +134,43 @@ Un possibile flusso di lavoro è il seguente:
 **Attenzione:** non è una sincronizzazione automatica tra personal trainer e cliente. L'app non offre messaggi coach-cliente integrati, dashboard dei membri o aggiornamenti delle schede in tempo reale. Il backup JSON contiene modelli di sessione, non un programma generato automaticamente. Prima di distribuire i file, verifica quali sessioni vengono incluse nell'esportazione e prova l'importazione. È prudente salvare una copia delle sessioni già presenti prima di importare un altro file.
 
 Se più persone possono seguire **la stessa routine valutata dal trainer**, puoi condividere con loro lo stesso file verificato. Se hanno necessità differenti, prepara e controlla i modelli appropriati per ciascuna persona. È il coach a decidere, non l'app.
+
+La tabella seguente riassume che cosa permette questo flusso manuale e che cosa non è supportato:
+
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Riutilizzare e condividere modelli di sessione con più clienti: flusso manuale e limiti</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Scenario di condivisione</th>
+        <th scope="col" role="columnheader">Cosa può fare il personal trainer manualmente</th>
+        <th scope="col" role="columnheader">Cosa non fa l'app</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell" data-label="Scenario di condivisione">Una routine per più clienti</td>
+        <td role="cell" data-label="Cosa può fare il personal trainer manualmente">Esportare un backup JSON dei modelli di sessione già verificato e inviare lo stesso file a ogni cliente per l'importazione manuale.</td>
+        <td role="cell" data-label="Cosa non fa l'app">Nessuna condivisione integrata, nessun account cliente e nessuna assegnazione automatica delle schede.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Scenario di condivisione">Una scheda diversa per ogni cliente</td>
+        <td role="cell" data-label="Cosa può fare il personal trainer manualmente">Preparare ed esportare un backup JSON separato per il programma di ciascun cliente.</td>
+        <td role="cell" data-label="Cosa non fa l'app">L'app non genera né assegna programmi personalizzati ad account cliente.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Scenario di condivisione">Modificare la routine in seguito</td>
+        <td role="cell" data-label="Cosa può fare il personal trainer manualmente">Modificare o duplicare le sessioni, esportare un JSON aggiornato e inviarlo di nuovo.</td>
+        <td role="cell" data-label="Cosa non fa l'app">Nessuna sincronizzazione automatica: ogni cliente deve importare il nuovo file sul proprio dispositivo.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Scenario di condivisione">Verificare il lavoro svolto dal cliente</td>
+        <td role="cell" data-label="Cosa può fare il personal trainer manualmente">Il trainer può guardare soltanto ciò che è visibile sul dispositivo del cliente durante la sessione.</td>
+        <td role="cell" data-label="Cosa non fa l'app">Lo storico delle sessioni completate resta locale; i backup JSON contengono modelli di sessione, non lo storico completato.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Per approfondire, consulta la pagina [backup JSON e cronologia degli allenamenti](/it/features/workout-history/).
 
