@@ -4,15 +4,15 @@
 
 @theme {
   /* Brand surfaces */
-  --color-bg: #050805;
-  --color-surface: #0c110d;
-  --color-surface-raised: #111813;
-  --color-surface-hover: #19221b;
+  --color-bg: #080b09;
+  --color-surface: #101713;
+  --color-surface-raised: #151d18;
+  --color-surface-hover: #1c261f;
 
   /* Text */
-  --color-ink: #f7f9f5;
-  --color-muted: #a7b0a8;
-  --color-muted-strong: #c8d0c8;
+  --color-ink: #f5f7f2;
+  --color-muted: #9aa69c;
+  --color-muted-strong: #bbc4bc;
 
   /* Accent + borders */
   --color-line: rgba(211, 255, 181, 0.15);
@@ -129,47 +129,37 @@
 
   /* One consistent, centered content container for the whole site. */
   .container-wide {
-    width: min(calc(100% - 72px), 1600px);
+    width: min(calc(100% - 48px), 1200px);
     margin-inline: auto;
   }
 
   .container-narrow {
-    width: min(calc(100% - 72px), 920px);
+    width: min(calc(100% - 48px), 820px);
     margin-inline: auto;
   }
 
-  @media (max-width: 480px) {
+  @media (min-width: 768px) {
     .container-wide {
-      width: calc(100% - 32px);
+      width: min(calc(100% - 96px), 1200px);
     }
 
     .container-narrow {
-      width: calc(100% - 32px);
-    }
-  }
-
-  @media (min-width: 1440px) {
-    .container-wide {
-      width: min(calc(100% - 144px), 1600px);
-    }
-
-    .container-narrow {
-      width: min(calc(100% - 144px), 920px);
+      width: min(calc(100% - 96px), 820px);
     }
   }
 
   /* Consistent vertical rhythm for full-width page sections. */
   .section {
-    padding-block: clamp(32px, 4.5vw, 80px);
+    padding-block: clamp(64px, 7vw, 112px);
   }
 
   /* Responsive display typography. */
   .hero-title {
     font-family: var(--font-display);
     font-weight: 700;
-    font-size: clamp(2.5rem, 5vw, 5.5rem);
-    line-height: 1.05;
-    letter-spacing: -0.035em;
+    font-size: clamp(2.3rem, 4.4vw, 4.6rem);
+    line-height: 1.07;
+    letter-spacing: -0.03em;
   }
 
   .section-title {
@@ -231,6 +221,23 @@
     background-color: var(--color-surface);
     border: 1px solid var(--color-line);
     border-radius: var(--radius-card);
+  }
+
+  /* Voice demo controls */
+  .demo-select {
+    min-height: 48px;
+    padding: 0.5rem 0.9rem;
+    border-radius: var(--radius-button);
+    border: 1px solid var(--color-line-strong);
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  .demo-select:hover {
+    border-color: var(--color-accent);
   }
 
   .text-balance {

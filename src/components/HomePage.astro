@@ -33,33 +33,25 @@ const howItWorksPath = localizedPath('/how-it-works/', locale);
       height={IMAGES.heroBackground.height}
       fetchpriority="high"
       decoding="async"
-      class="h-full w-full object-cover"
+      class="h-full w-full object-cover opacity-70 saturate-75"
     />
   </div>
   <div
     aria-hidden="true"
-    class="absolute inset-0 -z-10 bg-[linear-gradient(100deg,rgba(5,8,5,0.96)_0%,rgba(5,8,5,0.84)_40%,rgba(5,8,5,0.55)_100%)]"
+    class="absolute inset-0 -z-10 bg-[linear-gradient(100deg,rgba(8,11,9,0.97)_0%,rgba(8,11,9,0.9)_42%,rgba(8,11,9,0.62)_100%)]"
   ></div>
 
-  <div class="container-wide relative grid items-center gap-10 pt-6 pb-14 sm:pt-8 sm:pb-16 lg:grid-cols-2 lg:gap-[clamp(48px,4vw,80px)] lg:pt-10 lg:pb-24">
-    <div class="text-center">
+  <div class="container-wide relative grid items-center gap-10 pt-10 pb-16 sm:pt-12 sm:pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-[clamp(40px,4vw,72px)] lg:pt-16 lg:pb-28">
+    <div class="text-center lg:text-left">
       <p class="eyebrow">{c.eyebrow}</p>
-      <h1 class="hero-title text-balance mx-auto mt-5 max-w-[14ch]">{c.h1}</h1>
-      <p class="mx-auto mt-6 max-w-[58ch] text-lg text-muted-strong">{c.lead}</p>
+      <h1 class="hero-title text-balance mx-auto mt-5 max-w-[14ch] lg:mx-0">{c.h1}</h1>
+      <p class="mx-auto mt-6 max-w-[52ch] text-base text-muted-strong sm:text-lg lg:mx-0">{c.lead}</p>
 
-      <div class="mt-8 flex justify-center">
+      <div class="mt-8 flex justify-center lg:justify-start">
         <StoreBadges locale={locale} />
       </div>
 
-      <a
-        href={howItWorksPath}
-        class="mt-5 inline-flex items-center gap-2 font-semibold text-accent transition-colors hover:text-accent-strong"
-      >
-        {c.seeHowItWorks}
-        <span aria-hidden="true">→</span>
-      </a>
-
-      <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-sm text-muted">
+      <ul class="mt-4 flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-sm text-muted-strong lg:justify-start">
         {
           c.proof.map((item, index) => (
             <li class="flex items-center gap-2">
@@ -69,10 +61,17 @@ const howItWorksPath = localizedPath('/how-it-works/', locale);
           ))
         }
       </ul>
-      <p class="mt-3 text-sm text-muted-strong">{c.pricing}</p>
+
+      <a
+        href={howItWorksPath}
+        class="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-colors hover:text-accent-strong"
+      >
+        {c.seeHowItWorks}
+        <span aria-hidden="true">→</span>
+      </a>
     </div>
 
-    <div class="flex justify-center lg:justify-end lg:pr-50">
+    <div class="flex justify-center lg:justify-end">
       <img
         src={IMAGES.appMockup.src}
         alt={IMAGES.appMockup.alt}
@@ -80,8 +79,50 @@ const howItWorksPath = localizedPath('/how-it-works/', locale);
         height={IMAGES.appMockup.height}
         fetchpriority="high"
         decoding="async"
-        class="w-[min(100%,clamp(260px,32vw,420px))] rounded-[22px]"
+        class="w-[min(100%,clamp(260px,30vw,400px))] rounded-[30px] shadow-[0_0_80px_rgba(200,245,0,0.10)]"
       />
+    </div>
+  </div>
+</section>
+
+<!-- Voice demo -->
+<section class="section border-b border-line" aria-labelledby="voice-demo-heading">
+  <div class="container-wide">
+    <div class="card grid gap-8 p-8 sm:p-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-12">
+      <div>
+        <p class="eyebrow">{c.demo.kicker}</p>
+        <h2 id="voice-demo-heading" class="section-title text-balance mt-4">{c.demo.heading}</h2>
+        <p class="mt-5 max-w-[54ch] text-lg text-muted-strong">{c.demo.body}</p>
+        <p class="mt-4 text-sm text-muted">{c.demo.note}</p>
+      </div>
+
+      <div class="flex flex-col items-center gap-5 lg:items-end">
+        <div class="flex items-center gap-3">
+          <label for="voice-demo-pace" class="text-sm font-semibold text-muted-strong">{c.demo.paceLabel}</label>
+          <select id="voice-demo-pace" data-demo-pace class="demo-select">
+            <option value="2">2 {c.demo.paceUnit}</option>
+            <option value="3" selected>3 {c.demo.paceUnit}</option>
+            <option value="4">4 {c.demo.paceUnit}</option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-primary min-w-[216px]"
+          data-demo-toggle
+          data-play-label={c.demo.play}
+          data-stop-label={c.demo.stop}
+          data-playing-label={c.demo.playing}
+          data-unsupported-label={c.demo.unsupported}
+          data-words={JSON.stringify(c.demo.words)}
+          aria-pressed="false"
+        >
+          <span aria-hidden="true" data-demo-icon>▶</span>
+          <span data-demo-label>{c.demo.play}</span>
+        </button>
+
+        <p data-demo-status role="status" aria-live="polite" class="min-h-5 text-center text-sm text-muted lg:text-right"></p>
+      </div>
     </div>
   </div>
 </section>
@@ -269,3 +310,92 @@ const howItWorksPath = localizedPath('/how-it-works/', locale);
 </section>
 
 <FinalCTA locale={locale} />
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('[data-demo-toggle]');
+  const pace = document.querySelector<HTMLSelectElement>('[data-demo-pace]');
+  const label = document.querySelector<HTMLElement>('[data-demo-label]');
+  const icon = document.querySelector<HTMLElement>('[data-demo-icon]');
+  const status = document.querySelector<HTMLElement>('[data-demo-status]');
+
+  if (toggle && pace && label && icon && status) {
+    const synth = window.speechSynthesis;
+    const playLabel = toggle.dataset.playLabel ?? 'Hear an example';
+    const stopLabel = toggle.dataset.stopLabel ?? 'Stop';
+    const playingLabel = toggle.dataset.playingLabel ?? '';
+    const unsupportedLabel = toggle.dataset.unsupportedLabel ?? '';
+
+    let words: string[] = [];
+    try {
+      words = JSON.parse(toggle.dataset.words ?? '[]');
+    } catch {
+      words = [];
+    }
+
+    if (!synth || typeof SpeechSynthesisUtterance === 'undefined' || words.length === 0) {
+      toggle.disabled = true;
+      status.textContent = unsupportedLabel;
+    } else {
+      let timer: number | undefined;
+      let index = 0;
+      let playing = false;
+
+      const setUi = (active: boolean) => {
+        playing = active;
+        toggle.setAttribute('aria-pressed', String(active));
+        label.textContent = active ? stopLabel : playLabel;
+        icon.textContent = active ? '■' : '▶';
+        status.textContent = active ? playingLabel : '';
+      };
+
+      const stop = () => {
+        if (timer !== undefined) {
+          window.clearTimeout(timer);
+          timer = undefined;
+        }
+        synth.cancel();
+        index = 0;
+        setUi(false);
+      };
+
+      const speakNext = () => {
+        if (!playing) return;
+        if (index >= words.length) {
+          stop();
+          return;
+        }
+        const utterance = new SpeechSynthesisUtterance(words[index] ?? '');
+        utterance.lang = document.documentElement.lang === 'it' ? 'it-IT' : 'en-US';
+        utterance.rate = 0.95;
+        utterance.volume = 1;
+        synth.speak(utterance);
+        index += 1;
+        const seconds = Number(pace.value) || 3;
+        timer = window.setTimeout(speakNext, seconds * 1000);
+      };
+
+      toggle.addEventListener('click', () => {
+        if (playing) {
+          stop();
+        } else {
+          synth.cancel();
+          index = 0;
+          setUi(true);
+          speakNext();
+        }
+      });
+
+      pace.addEventListener('change', () => {
+        if (!playing) return;
+        if (timer !== undefined) window.clearTimeout(timer);
+        const seconds = Number(pace.value) || 3;
+        timer = window.setTimeout(speakNext, seconds * 1000);
+      });
+
+      window.addEventListener('pagehide', stop);
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && playing) stop();
+      });
+    }
+  }
+</script>

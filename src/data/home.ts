@@ -21,8 +21,20 @@ export interface HomeContent {
   h1: string;
   lead: string;
   proof: string[];
-  pricing: string;
   seeHowItWorks: string;
+  demo: {
+    kicker: string;
+    heading: string;
+    body: string;
+    note: string;
+    paceLabel: string;
+    paceUnit: string;
+    play: string;
+    stop: string;
+    playing: string;
+    unsupported: string;
+    words: string[];
+  };
   value: {
     heading: string;
     intro: string;
@@ -71,10 +83,24 @@ export const home: Record<Locale, HomeContent> = {
     eyebrow: 'VOICE-GUIDED WORKOUT COACH',
     h1: 'Your reps. Your pace. Counted out loud.',
     lead:
-      'Set the repetitions and seconds between counts. Voice Rep Counter speaks each number at your chosen pace, then helps you time your rest and move through your workout—without constantly checking your phone.',
-    proof: ['Voice-guided rep pacing', 'Spoken rest countdowns', 'No account needed'],
-    pricing: 'Free with ads · Core workouts work offline',
+      'Set your pace, press start, and focus on your workout. Voice Rep Counter speaks your reps and guides your rest.',
+    proof: ['Free with ads', 'No account needed', 'Core workouts work offline'],
     seeHowItWorks: 'See how it works',
+    demo: {
+      kicker: 'HEAR AN EXAMPLE',
+      heading: 'Listen to how the count sounds',
+      body:
+        'Press play to hear a short spoken count. The demo uses your device’s speech voice; inside the app you control speech rate, pitch and volume.',
+      note: 'Audio starts only when you press the button.',
+      paceLabel: 'Count every',
+      paceUnit: 'seconds',
+      play: 'Hear an example',
+      stop: 'Stop the demo',
+      playing: 'Playing a short spoken count…',
+      unsupported:
+        'This browser does not support speech playback. Open the page in Chrome, Safari or Edge to listen.',
+      words: ['One', 'Two', 'Three', 'Four', 'Five'],
+    },
     value: {
       heading: 'Stay in your workout. Let the voice do the counting.',
       intro:
@@ -226,10 +252,24 @@ export const home: Record<Locale, HomeContent> = {
     eyebrow: 'ALLENAMENTO GUIDATO DALLA VOCE',
     h1: 'Le tue ripetizioni. Il tuo ritmo. Una voce che conta.',
     lead:
-      'Imposta il numero di ripetizioni e i secondi tra un conteggio e l’altro. Voice Rep Counter pronuncia ogni numero al ritmo che scegli, ti accompagna durante le pause e ti aiuta a seguire la tua routine senza controllare continuamente il telefono.',
-    proof: ['Conteggio guidato dalla voce', 'Conto alla rovescia delle pause', 'Nessun account richiesto'],
-    pricing: 'Gratis con pubblicità · Funzioni principali offline',
+      'Imposta il ritmo, premi Start e concentrati sull’allenamento. Voice Rep Counter pronuncia le ripetizioni e guida il recupero.',
+    proof: ['Gratis con pubblicità', 'Nessun account richiesto', 'Allenamenti principali offline'],
     seeHowItWorks: 'Scopri come funziona',
+    demo: {
+      kicker: 'ASCOLTA UN ESEMPIO',
+      heading: 'Senti come suona il conteggio',
+      body:
+        'Premi play per ascoltare un breve conteggio vocale. La demo usa la voce del tuo dispositivo; nell’app puoi regolare velocità, tono e volume.',
+      note: 'L’audio parte solo quando premi il pulsante.',
+      paceLabel: 'Un numero ogni',
+      paceUnit: 'secondi',
+      play: 'Ascolta un esempio',
+      stop: 'Ferma la demo',
+      playing: 'Conteggio vocale in riproduzione…',
+      unsupported:
+        'Questo browser non supporta la riproduzione vocale. Apri la pagina con Chrome, Safari o Edge per ascoltare.',
+      words: ['Uno', 'Due', 'Tre', 'Quattro', 'Cinque'],
+    },
     value: {
       heading: 'Concentrati sul movimento. Al conteggio pensa la voce.',
       intro:
