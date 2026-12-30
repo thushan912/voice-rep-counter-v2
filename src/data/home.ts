@@ -62,6 +62,13 @@ export interface HomeContent {
     intro: string;
     cards: { title: string; body: string; href: string }[];
   };
+  blog: {
+    kicker: string;
+    heading: string;
+    intro: string;
+    cta: string;
+    readLabel: string;
+  };
   credibility: {
     heading: string;
     body: string;
@@ -191,6 +198,14 @@ export const home: Record<Locale, HomeContent> = {
         { title: 'Planks', body: 'Use a timed interval and audible ending.', href: '/exercises/plank-timer/' },
         { title: 'Circuit sessions', body: 'Alternate configured rep and rest segments.', href: '/features/sequential-workouts/' },
       ],
+    },
+    blog: {
+      kicker: 'FROM THE BLOG',
+      heading: 'Guides for pacing, rest and routines',
+      intro:
+        'Practical articles on spoken rep counting, rest timers and building routines that match how Voice Rep Counter actually works.',
+      cta: 'View all articles',
+      readLabel: 'Read the guide',
     },
     credibility: {
       heading: 'Simple, focused workout pacing',
@@ -360,6 +375,14 @@ export const home: Record<Locale, HomeContent> = {
         { title: 'Plank', body: 'Usa un intervallo a tempo con fine sonora.', href: '/exercises/plank-timer/' },
         { title: 'Sessioni a circuito', body: 'Alterna segmenti di ripetizioni e riposo.', href: '/features/sequential-workouts/' },
       ],
+    },
+    blog: {
+      kicker: 'DAL BLOG',
+      heading: 'Guide su ritmo, recupero e routine',
+      intro:
+        'Articoli pratici su conteggio vocale, timer di recupero e costruzione di routine, basati su come funziona davvero Voice Rep Counter.',
+      cta: 'Tutti gli articoli',
+      readLabel: 'Leggi la guida',
     },
     credibility: {
       heading: 'Un ritmo semplice e mirato',
