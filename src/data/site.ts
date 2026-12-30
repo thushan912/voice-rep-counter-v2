@@ -42,9 +42,9 @@ export const IMAGES = {
   } satisfies ImageAsset,
   appMockup: {
     src: '/assets/images/Main-App-Mockup.webp',
-    width: 971,
-    height: 1619,
-    alt: 'Illustration of the Voice Rep Counter app interface for voice-guided workout pacing.',
+    width: 725,
+    height: 1582,
+    alt: 'Voice Rep Counter app screen showing a push-up set at spoken count 24, with pause and stop controls.',
   } satisfies ImageAsset,
   voiceRepCounting: {
     src: '/assets/images/Voice-Rep-Counting.webp',
