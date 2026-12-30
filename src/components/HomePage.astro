@@ -105,13 +105,31 @@ const howItWorksPath = localizedPath('/how-it-works/', locale);
       </div>
 
       <div class="flex flex-col items-center gap-5 lg:items-end">
-        <div class="flex items-center gap-3">
-          <label for="voice-demo-pace" class="text-sm font-semibold text-muted-strong">{c.demo.paceLabel}</label>
-          <select id="voice-demo-pace" data-demo-pace class="demo-select">
-            <option value="2">2 {c.demo.paceUnit}</option>
-            <option value="3" selected>3 {c.demo.paceUnit}</option>
-            <option value="4">4 {c.demo.paceUnit}</option>
-          </select>
+        <div class="demo-pace">
+          <label for="voice-demo-pace" class="demo-pace-label">{c.demo.paceLabel}</label>
+          <div class="demo-pace-control">
+            <select id="voice-demo-pace" data-demo-pace class="demo-select">
+              <option value="2">2 {c.demo.paceUnit}</option>
+              <option value="3" selected>3 {c.demo.paceUnit}</option>
+              <option value="4">4 {c.demo.paceUnit}</option>
+            </select>
+            <svg
+              class="demo-select-chevron"
+              width="16"
+              height="16"
+              viewBox="0 0 20 20"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M5 7.5 10 12.5 15 7.5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </div>
         </div>
 
         <button
