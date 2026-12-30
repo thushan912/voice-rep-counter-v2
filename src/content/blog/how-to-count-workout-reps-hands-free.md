@@ -61,12 +61,35 @@ You can reuse a saved session instead of entering the same settings before every
 
 Imagine you create a session called `Squats` with these settings:
 
-| Setting | Example value |
-| --- | --- |
-| Session type | Reps Counter |
-| Target | 10 repetitions |
-| Interval | 4 seconds between numbers |
-| Voice | Your selected spoken voice |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Example Reps Counter session settings</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Setting</th>
+        <th scope="col" role="columnheader">Example value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Session type</td>
+        <td role="cell" data-label="Example value">Reps Counter</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Target</td>
+        <td role="cell" data-label="Example value">10 repetitions</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Interval</td>
+        <td role="cell" data-label="Example value">4 seconds between numbers</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Voice</td>
+        <td role="cell" data-label="Example value">Your selected spoken voice</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 The app calls out each number at the chosen interval. You perform the movement at a pace you can control, using the next number as a cue. If the interval feels too short, pause and choose a longer one for the next attempt.
 
@@ -92,12 +115,40 @@ The rest duration above is just a configuration example. Choose a rest period ap
 
 There isn't one correct method for every workout. Choose based on whether you want to track completed movements or follow a fixed pace.
 
-| Counting method | What you do | Main limitation |
-| --- | --- | --- |
-| Mental counting | Keep the number in your head | You can lose track or change pace without noticing |
-| Manual tap counter | Tap the screen after each rep | You need to interact with the device |
-| Spoken rep timer | Follow numbers announced at a chosen interval | The timer cannot tell whether you actually completed a rep |
-| Automatic detection app | Let sensors or a camera estimate completed movements | Detection can depend on the technology and setup |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Counting methods compared: what you do and the main limitation</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Counting method</th>
+        <th scope="col" role="columnheader">What you do</th>
+        <th scope="col" role="columnheader">Main limitation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Counting method">Mental counting</td>
+        <td role="cell" data-label="What you do">Keep the number in your head</td>
+        <td role="cell" data-label="Main limitation">You can lose track or change pace without noticing</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Counting method">Manual tap counter</td>
+        <td role="cell" data-label="What you do">Tap the screen after each rep</td>
+        <td role="cell" data-label="Main limitation">You need to interact with the device</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Counting method">Spoken rep timer</td>
+        <td role="cell" data-label="What you do">Follow numbers announced at a chosen interval</td>
+        <td role="cell" data-label="Main limitation">The timer cannot tell whether you actually completed a rep</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Counting method">Automatic detection app</td>
+        <td role="cell" data-label="What you do">Let sensors or a camera estimate completed movements</td>
+        <td role="cell" data-label="Main limitation">Detection can depend on the technology and setup</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 A spoken timer is a practical choice when you want **audible pacing with less screen checking**. If you need a system that observes and verifies each completed movement, look for an automatic detection tool instead. Our guide to [voice rep timers versus automatic rep detection](/blog/voice-rep-timer-vs-automatic-rep-detection/) explains the difference.
 

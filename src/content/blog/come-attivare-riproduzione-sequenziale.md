@@ -38,11 +38,31 @@ Questa guida usa schermate reali dell'app e chiarisce anche la differenza tra qu
 
 Dopo aver attivato **Play Sequentially**, il pulsante **▶ scelto determina quali sessioni verranno riprodotte**.
 
-| Dove premi | Che cosa succede |
-| --- | --- |
-| **▶ in alto a destra di WORKOUT SESSIONS**, accanto al numero totale | Avvia **tutte le sessioni in sequenza, anche di gruppi diversi**, nell'interfaccia attuale. |
-| **▶ accanto al nome di un gruppo**, per esempio `back` | Avvia **solo le sessioni di quel gruppo**, nell'ordine configurato. |
-| **Una singola sessione**, per esempio `pullup` | Inizia dalla sessione scelta e continua con quelle successive **dello stesso gruppo**. |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Comandi di riproduzione e ciò che avviano</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Dove premi</th>
+        <th scope="col" role="columnheader">Che cosa succede</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Dove premi"><strong>▶ in alto a destra di WORKOUT SESSIONS</strong>, accanto al numero totale</td>
+        <td role="cell" data-label="Che cosa succede">Avvia <strong>tutte le sessioni in sequenza, anche di gruppi diversi</strong>, nell'interfaccia attuale.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Dove premi"><strong>▶ accanto al nome di un gruppo</strong>, per esempio <code>back</code></td>
+        <td role="cell" data-label="Che cosa succede">Avvia <strong>solo le sessioni di quel gruppo</strong>, nell'ordine configurato.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Dove premi"><strong>Una singola sessione</strong>, per esempio <code>pullup</code></td>
+        <td role="cell" data-label="Che cosa succede">Inizia dalla sessione scelta e continua con quelle successive <strong>dello stesso gruppo</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Ad esempio, potresti avere la sezione `Ungrouped` con *Treadmill run* e *Pull-ups* e il gruppo `back` con *Pullup*. Il ▶ accanto a `back` avvia soltanto quel gruppo; il ▶ generale in alto a destra è il comando per riprodurre l'intera raccolta di sessioni.
 
@@ -67,12 +87,40 @@ Quando crei o modifichi una sessione, il campo **Category (optional)** serve a o
 
 Esempio di sequenza in un unico gruppo:
 
-| Ordine | Sessione | Configurazione di esempio |
-| --- | --- | --- |
-| 1 | Flessioni | 10 conteggi vocali, intervallo di 3 secondi |
-| 2 | Recupero | Rest Timer di 60 secondi |
-| 3 | Squat | 12 conteggi vocali, intervallo di 4 secondi |
-| 4 | Recupero | Rest Timer di 60 secondi |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Esempio di ordine delle sessioni in un’unica categoria</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Ordine</th>
+        <th scope="col" role="columnheader">Sessione</th>
+        <th scope="col" role="columnheader">Configurazione di esempio</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Ordine">1</td>
+        <td role="cell" data-label="Sessione">Flessioni</td>
+        <td role="cell" data-label="Configurazione di esempio">10 conteggi vocali, intervallo di 3 secondi</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Ordine">2</td>
+        <td role="cell" data-label="Sessione">Recupero</td>
+        <td role="cell" data-label="Configurazione di esempio">Rest Timer di 60 secondi</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Ordine">3</td>
+        <td role="cell" data-label="Sessione">Squat</td>
+        <td role="cell" data-label="Configurazione di esempio">12 conteggi vocali, intervallo di 4 secondi</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Ordine">4</td>
+        <td role="cell" data-label="Sessione">Recupero</td>
+        <td role="cell" data-label="Configurazione di esempio">Rest Timer di 60 secondi</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Per riprodurre solo questa categoria, tocca il **▶ del gruppo**. Per conoscere meglio l'organizzazione delle sessioni, consulta le pagine dedicate alle [sessioni personalizzate](/it/features/custom-sessions/) e agli [allenamenti in sequenza](/it/features/sequential-workouts/). Se prepari routine per i tuoi clienti, leggi [schede di allenamento per personal trainer](/it/blog/schede-allenamento-personal-trainer/).
 

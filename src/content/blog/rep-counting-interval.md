@@ -26,11 +26,35 @@ In Voice Rep Counter, a Reps Counter session has a target count and an interval 
 
 It is worth separating three settings that are easy to confuse:
 
-| Setting | What it changes | Where it lives |
-| --- | --- | --- |
-| Target reps | How many numbers are spoken | Reps Counter session |
-| Timing interval | Seconds between those numbers | Reps Counter session |
-| Speech rate / pitch | How the number itself sounds | Voice settings (TTS) |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Rep counting settings and where each one lives</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Setting</th>
+        <th scope="col" role="columnheader">What it changes</th>
+        <th scope="col" role="columnheader">Where it lives</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Target reps</td>
+        <td role="cell" data-label="What it changes">How many numbers are spoken</td>
+        <td role="cell" data-label="Where it lives">Reps Counter session</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Timing interval</td>
+        <td role="cell" data-label="What it changes">Seconds between those numbers</td>
+        <td role="cell" data-label="Where it lives">Reps Counter session</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setting">Speech rate / pitch</td>
+        <td role="cell" data-label="What it changes">How the number itself sounds</td>
+        <td role="cell" data-label="Where it lives">Voice settings (TTS)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 A shorter interval means the next number arrives sooner. A faster speech rate means the same number is pronounced more quickly. They are different controls, and changing one does not change the other.
 
@@ -51,13 +75,51 @@ The interval also interacts with the exercise you picked. A movement you can per
 
 The values below are **test starting points**, not prescriptions. They exist so you do not start from a random guess.
 
-| Interval | Feels like | Reasonable starting point for | Watch out for |
-| --- | --- | --- | --- |
-| 1 second | Almost continuous counting | Short, quick movements; a fast cadence you already own | Speech may not finish before the next number starts |
-| 2 seconds | Tight, rhythmic | Punchy movements with a brief range of motion | Can encourage rushing if the movement is slower |
-| 3 seconds | Steady and neutral | Push-ups and similar mid-range movements | Slightly rushed for slow, controlled descents |
-| 4 seconds | Deliberate | Squats and movements with a controlled lowering phase | Can feel too slow for short-range work |
-| 5–6 seconds | Very slow | Tempo work, pauses, deliberate positions | Count loses rhythm and becomes a checkpoint |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Rep counting intervals: feel, starting points and cautions</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Interval</th>
+        <th scope="col" role="columnheader">Feels like</th>
+        <th scope="col" role="columnheader">Reasonable starting point for</th>
+        <th scope="col" role="columnheader">Watch out for</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Interval">1 second</td>
+        <td role="cell" data-label="Feels like">Almost continuous counting</td>
+        <td role="cell" data-label="Reasonable starting point for">Short, quick movements; a fast cadence you already own</td>
+        <td role="cell" data-label="Watch out for">Speech may not finish before the next number starts</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Interval">2 seconds</td>
+        <td role="cell" data-label="Feels like">Tight, rhythmic</td>
+        <td role="cell" data-label="Reasonable starting point for">Punchy movements with a brief range of motion</td>
+        <td role="cell" data-label="Watch out for">Can encourage rushing if the movement is slower</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Interval">3 seconds</td>
+        <td role="cell" data-label="Feels like">Steady and neutral</td>
+        <td role="cell" data-label="Reasonable starting point for">Push-ups and similar mid-range movements</td>
+        <td role="cell" data-label="Watch out for">Slightly rushed for slow, controlled descents</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Interval">4 seconds</td>
+        <td role="cell" data-label="Feels like">Deliberate</td>
+        <td role="cell" data-label="Reasonable starting point for">Squats and movements with a controlled lowering phase</td>
+        <td role="cell" data-label="Watch out for">Can feel too slow for short-range work</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Interval">5–6 seconds</td>
+        <td role="cell" data-label="Feels like">Very slow</td>
+        <td role="cell" data-label="Reasonable starting point for">Tempo work, pauses, deliberate positions</td>
+        <td role="cell" data-label="Watch out for">Count loses rhythm and becomes a checkpoint</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 If you only want one number to remember: **start at 3 seconds, then move one step in the direction that felt wrong.** That single rule resolves most first attempts.
 

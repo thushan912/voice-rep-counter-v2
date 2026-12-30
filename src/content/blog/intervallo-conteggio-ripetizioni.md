@@ -26,11 +26,35 @@ In Voice Rep Counter una sessione **Reps Counter** ha un numero target di ripeti
 
 Vale la pena distinguere tre impostazioni che si confondono facilmente:
 
-| Impostazione | Cosa cambia | Dove si trova |
-| --- | --- | --- |
-| Ripetizioni target | Quanti numeri vengono pronunciati | Sessione Reps Counter |
-| Intervallo tra i conteggi | Secondi tra un numero e il successivo | Sessione Reps Counter |
-| Velocità della voce / tono | Come suona il numero | Impostazioni vocali (TTS) |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Impostazioni del conteggio vocale e dove si trovano</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Impostazione</th>
+        <th scope="col" role="columnheader">Cosa cambia</th>
+        <th scope="col" role="columnheader">Dove si trova</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Impostazione">Ripetizioni target</td>
+        <td role="cell" data-label="Cosa cambia">Quanti numeri vengono pronunciati</td>
+        <td role="cell" data-label="Dove si trova">Sessione Reps Counter</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Impostazione">Intervallo tra i conteggi</td>
+        <td role="cell" data-label="Cosa cambia">Secondi tra un numero e il successivo</td>
+        <td role="cell" data-label="Dove si trova">Sessione Reps Counter</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Impostazione">Velocità della voce / tono</td>
+        <td role="cell" data-label="Cosa cambia">Come suona il numero</td>
+        <td role="cell" data-label="Dove si trova">Impostazioni vocali (TTS)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Un intervallo più breve significa che il numero successivo arriva prima. Una velocità di pronuncia più alta significa che lo stesso numero viene pronunciato più in fretta. Sono comandi diversi: modificarne uno non modifica l’altro.
 
@@ -51,13 +75,51 @@ L’intervallo interagisce anche con l’esercizio scelto: un movimento che eseg
 
 I valori qui sotto sono **punti di partenza da testare**, non prescrizioni. Servono a evitare di iniziare da un numero scelto a caso.
 
-| Intervallo | Sensazione | Punto di partenza plausibile per | Attenzione a |
-| --- | --- | --- | --- |
-| 1 secondo | Conteggio quasi continuo | Movimenti brevi e rapidi; un ritmo già tuo | La voce può non finire prima del numero successivo |
-| 2 secondi | Serrato e ritmico | Movimenti esplosivi con escursione breve | Può spingere a correre se il movimento è più lento |
-| 3 secondi | Costante e neutro | Piegamenti e movimenti a media escursione | Un po’ stretto per discese molto controllate |
-| 4 secondi | Deliberato | Squat e movimenti con discesa controllata | Può sembrare troppo lento per movimenti brevi |
-| 5–6 secondi | Molto lento | Lavoro di tempo, sospensioni, posizioni mantenute | Il conteggio perde ritmo e diventa un promemoria |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Intervalli di conteggio: sensazione, punti di partenza e attenzioni</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Intervallo</th>
+        <th scope="col" role="columnheader">Sensazione</th>
+        <th scope="col" role="columnheader">Punto di partenza plausibile per</th>
+        <th scope="col" role="columnheader">Attenzione a</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Intervallo">1 secondo</td>
+        <td role="cell" data-label="Sensazione">Conteggio quasi continuo</td>
+        <td role="cell" data-label="Punto di partenza plausibile per">Movimenti brevi e rapidi; un ritmo già tuo</td>
+        <td role="cell" data-label="Attenzione a">La voce può non finire prima del numero successivo</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Intervallo">2 secondi</td>
+        <td role="cell" data-label="Sensazione">Serrato e ritmico</td>
+        <td role="cell" data-label="Punto di partenza plausibile per">Movimenti esplosivi con escursione breve</td>
+        <td role="cell" data-label="Attenzione a">Può spingere a correre se il movimento è più lento</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Intervallo">3 secondi</td>
+        <td role="cell" data-label="Sensazione">Costante e neutro</td>
+        <td role="cell" data-label="Punto di partenza plausibile per">Piegamenti e movimenti a media escursione</td>
+        <td role="cell" data-label="Attenzione a">Un po’ stretto per discese molto controllate</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Intervallo">4 secondi</td>
+        <td role="cell" data-label="Sensazione">Deliberato</td>
+        <td role="cell" data-label="Punto di partenza plausibile per">Squat e movimenti con discesa controllata</td>
+        <td role="cell" data-label="Attenzione a">Può sembrare troppo lento per movimenti brevi</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Intervallo">5–6 secondi</td>
+        <td role="cell" data-label="Sensazione">Molto lento</td>
+        <td role="cell" data-label="Punto di partenza plausibile per">Lavoro di tempo, sospensioni, posizioni mantenute</td>
+        <td role="cell" data-label="Attenzione a">Il conteggio perde ritmo e diventa un promemoria</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Se vuoi ricordare un solo numero: **parti da 3 secondi e poi spostati di un secondo nella direzione in cui qualcosa non ha funzionato.** Questa regola risolve la maggior parte dei primi tentativi.
 

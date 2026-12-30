@@ -38,11 +38,31 @@ This guide uses screenshots from the app and explains the difference between tho
 
 Once **Play Sequentially** is enabled, the **Play button you use determines the scope** of the sequence.
 
-| Where you tap | What happens |
-| --- | --- |
-| **▶ Top-right of WORKOUT SESSIONS** (beside the session total) | Starts **all sessions in sequence, across groups**, in the current app interface. |
-| **▶ Next to a group header**, such as `back` | Starts **only the sessions in that group**, in their configured order. |
-| **An individual session**, such as `pullup` | Starts with that session and continues through the following sessions **in the same group**. |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Playback controls and what each one starts</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Where you tap</th>
+        <th scope="col" role="columnheader">What happens</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Where you tap"><strong>▶ Top-right of WORKOUT SESSIONS</strong> (beside the session total)</td>
+        <td role="cell" data-label="What happens">Starts <strong>all sessions in sequence, across groups</strong>, in the current app interface.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Where you tap"><strong>▶ Next to a group header</strong>, such as <code>back</code></td>
+        <td role="cell" data-label="What happens">Starts <strong>only the sessions in that group</strong>, in their configured order.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Where you tap"><strong>An individual session</strong>, such as <code>pullup</code></td>
+        <td role="cell" data-label="What happens">Starts with that session and continues through the following sessions <strong>in the same group</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 For example, if you have an `Ungrouped` section with *Treadmill run* and *Pull-ups*, plus a `back` group containing *Pullup*, the group ▶ for `back` runs that group's sessions. The top-right ▶ is the control for running the full session collection.
 
@@ -67,12 +87,40 @@ In the session setup screen, groups are defined using the **Category (optional)*
 
 Example routine within a single category:
 
-| Order | Session | Example setup |
-| --- | --- | --- |
-| 1 | Push-ups | 10 spoken counts, 3 seconds apart |
-| 2 | Rest | 60-second Rest Timer |
-| 3 | Squats | 12 spoken counts, 4 seconds apart |
-| 4 | Rest | 60-second Rest Timer |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Example routine order within one category</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Order</th>
+        <th scope="col" role="columnheader">Session</th>
+        <th scope="col" role="columnheader">Example setup</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Order">1</td>
+        <td role="cell" data-label="Session">Push-ups</td>
+        <td role="cell" data-label="Example setup">10 spoken counts, 3 seconds apart</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Order">2</td>
+        <td role="cell" data-label="Session">Rest</td>
+        <td role="cell" data-label="Example setup">60-second Rest Timer</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Order">3</td>
+        <td role="cell" data-label="Session">Squats</td>
+        <td role="cell" data-label="Example setup">12 spoken counts, 4 seconds apart</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Order">4</td>
+        <td role="cell" data-label="Session">Rest</td>
+        <td role="cell" data-label="Example setup">60-second Rest Timer</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Use the **group ▶** to run this category on its own. For more about session types and categories, see [Custom Workout Sessions](/features/custom-sessions/) and [Sequential Workouts](/features/sequential-workouts/). If you are preparing routines for clients, see [workout plans for personal trainers](/blog/workout-plans-for-personal-trainers/).
 

@@ -24,13 +24,51 @@ Want to exercise without looking at your phone after every repetition? A **voice
 
 ## Five workout setups at a glance
 
-| Setup | Session type | Example configuration | What you hear |
-| --- | --- | --- | --- |
-| Push-up pacing | Reps Counter | 10 reps · 3 seconds between counts | Spoken numbers from 1 to 10 |
-| Squat pacing | Reps Counter | 12 reps · 4 seconds between counts | A steady spoken count |
-| Rest between sets | Rest Timer | 60 seconds | Ticks and a spoken final countdown |
-| Plank hold | Rest Timer | 45 seconds | Time cues and an audible ending |
-| Bodyweight circuit | Multiple saved sessions | Push-ups → rest → squats → rest → plank | Each configured session in order, within the app's playback rules |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Five voice counter app setups at a glance</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Setup</th>
+        <th scope="col" role="columnheader">Session type</th>
+        <th scope="col" role="columnheader">Example configuration</th>
+        <th scope="col" role="columnheader">What you hear</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Setup">Push-up pacing</td>
+        <td role="cell" data-label="Session type">Reps Counter</td>
+        <td role="cell" data-label="Example configuration">10 reps · 3 seconds between counts</td>
+        <td role="cell" data-label="What you hear">Spoken numbers from 1 to 10</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setup">Squat pacing</td>
+        <td role="cell" data-label="Session type">Reps Counter</td>
+        <td role="cell" data-label="Example configuration">12 reps · 4 seconds between counts</td>
+        <td role="cell" data-label="What you hear">A steady spoken count</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setup">Rest between sets</td>
+        <td role="cell" data-label="Session type">Rest Timer</td>
+        <td role="cell" data-label="Example configuration">60 seconds</td>
+        <td role="cell" data-label="What you hear">Ticks and a spoken final countdown</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setup">Plank hold</td>
+        <td role="cell" data-label="Session type">Rest Timer</td>
+        <td role="cell" data-label="Example configuration">45 seconds</td>
+        <td role="cell" data-label="What you hear">Time cues and an audible ending</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Setup">Bodyweight circuit</td>
+        <td role="cell" data-label="Session type">Multiple saved sessions</td>
+        <td role="cell" data-label="Example configuration">Push-ups → rest → squats → rest → plank</td>
+        <td role="cell" data-label="What you hear">Each configured session in order, within the app's playback rules</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 These are **illustrative starting configurations**, not prescribed exercise tempos. Adjust the time or target to match your ability, comfort, and training plan.
 

@@ -24,13 +24,51 @@ Durante una serie di piegamenti o squat, controllare il telefono per sapere a ch
 
 ## Cinque configurazioni da provare
 
-| Utilizzo | Tipo di sessione | Configurazione di esempio | Cosa sentirai |
-| --- | --- | --- | --- |
-| Piegamenti | Reps Counter | 10 ripetizioni · 3 secondi tra i numeri | Conteggio vocale da 1 a 10 |
-| Squat | Reps Counter | 12 ripetizioni · 4 secondi tra i numeri | Numeri pronunciati a ritmo costante |
-| Recupero tra le serie | Rest Timer | 60 secondi | Segnali acustici e conto alla rovescia finale |
-| Plank | Rest Timer | 45 secondi | Segnali temporali e avviso vocale conclusivo |
-| Circuito a corpo libero | Più sessioni salvate | Piegamenti → pausa → squat → pausa → plank | Le sessioni configurate nell'ordine previsto, nei limiti della riproduzione supportata |
+<div class="table-wrap">
+  <table class="compare-table" role="table">
+    <caption class="visually-hidden">Cinque configurazioni di contatore ripetizioni vocale</caption>
+    <thead>
+      <tr role="row">
+        <th scope="col" role="columnheader">Utilizzo</th>
+        <th scope="col" role="columnheader">Tipo di sessione</th>
+        <th scope="col" role="columnheader">Configurazione di esempio</th>
+        <th scope="col" role="columnheader">Cosa sentirai</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr role="row">
+        <td role="cell" data-label="Utilizzo">Piegamenti</td>
+        <td role="cell" data-label="Tipo di sessione">Reps Counter</td>
+        <td role="cell" data-label="Configurazione di esempio">10 ripetizioni · 3 secondi tra i numeri</td>
+        <td role="cell" data-label="Cosa sentirai">Conteggio vocale da 1 a 10</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Utilizzo">Squat</td>
+        <td role="cell" data-label="Tipo di sessione">Reps Counter</td>
+        <td role="cell" data-label="Configurazione di esempio">12 ripetizioni · 4 secondi tra i numeri</td>
+        <td role="cell" data-label="Cosa sentirai">Numeri pronunciati a ritmo costante</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Utilizzo">Recupero tra le serie</td>
+        <td role="cell" data-label="Tipo di sessione">Rest Timer</td>
+        <td role="cell" data-label="Configurazione di esempio">60 secondi</td>
+        <td role="cell" data-label="Cosa sentirai">Segnali acustici e conto alla rovescia finale</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Utilizzo">Plank</td>
+        <td role="cell" data-label="Tipo di sessione">Rest Timer</td>
+        <td role="cell" data-label="Configurazione di esempio">45 secondi</td>
+        <td role="cell" data-label="Cosa sentirai">Segnali temporali e avviso vocale conclusivo</td>
+      </tr>
+      <tr role="row">
+        <td role="cell" data-label="Utilizzo">Circuito a corpo libero</td>
+        <td role="cell" data-label="Tipo di sessione">Più sessioni salvate</td>
+        <td role="cell" data-label="Configurazione di esempio">Piegamenti → pausa → squat → pausa → plank</td>
+        <td role="cell" data-label="Cosa sentirai">Le sessioni configurate nell'ordine previsto, nei limiti della riproduzione supportata</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Sono **esempi di impostazione**, non tempi obbligatori o programmi di allenamento personalizzati. Modifica durata, intervalli e numero di ripetizioni in base alle tue esigenze.
 
