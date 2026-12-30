@@ -12,7 +12,7 @@ draft: false
 translationKey: 'enable-sequential-playback'
 related:
   - 'voice-counter-app-for-workouts'
-  - 'bodyweight-circuit-rep-rest-timers'
+  - 'workout-plans-for-personal-trainers'
   - 'rep-counting-interval'
 ---
 
@@ -74,7 +74,7 @@ Example routine within a single category:
 | 3 | Squats | 12 spoken counts, 4 seconds apart |
 | 4 | Rest | 60-second Rest Timer |
 
-Use the **group ▶** to run this category on its own. For more about session types and categories, see [Custom Workout Sessions](/features/custom-sessions/) and [Sequential Workouts](/features/sequential-workouts/).
+Use the **group ▶** to run this category on its own. For more about session types and categories, see [Custom Workout Sessions](/features/custom-sessions/) and [Sequential Workouts](/features/sequential-workouts/). If you are preparing routines for clients, see [workout plans for personal trainers](/blog/workout-plans-for-personal-trainers/).
 
 Voice Rep Counter speaks numbers at the timing you set; it **does not detect your physical repetitions**. A sequence moves forward according to the configured session timers, not by recognizing your movement.
 

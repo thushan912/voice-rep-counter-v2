@@ -7,8 +7,8 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 > trying to answer the **same question** for the same audience, because those pages compete with
 > each other in the same SERP. Keyword overlap is normal; intent overlap is cannibalisation.
 
-- **Last updated:** 2026-12-16
-- **Published:** 8 EN + 5 IT posts
+- **Last updated:** 2026-12-30
+- **Published:** 9 EN + 6 IT posts
 - **Content folder:** `src/content/blog/`
 - **Image folder:** `public/assets/blog/`
 - **Draft inbox:** `blog-draft/`
@@ -29,6 +29,7 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 | 6 | [`voice-counter-app-for-workouts`](src/content/blog/voice-counter-app-for-workouts.md) | Voice counter app for workouts: 5 rep and rest timer setups | *What concrete sessions can I build in a voice counter app?* (setup catalogue across exercise types) | voice counter app for workouts | voice counter app, spoken repetition timer, workout rest timer, bodyweight workout, plank timer, squat rep timer | `/assets/blog/voice-counter-app-for-workouts.webp` | 2026-12-03 |
 | 7 | [`rep-counting-interval`](src/content/blog/rep-counting-interval.md) | How to choose the right rep counting interval for workouts | *How many seconds should I set between spoken rep counts?* (setting decision) | rep counting interval | how many seconds between reps, voice rep counter settings, rep tempo timer, speech rate vs interval, rep counting interval | `/assets/blog/spoken-rep-counting-workout-tempo.webp` | 2026-12-13 |
 | 8 | [`how-to-enable-sequential-playback`](src/content/blog/how-to-enable-sequential-playback.md) | How to Enable Sequential Playback in Voice Rep Counter | *Where is the Play Sequentially setting and how do I play sessions in order?* (feature how-to) | how to enable sequential playback | play workout sessions in order, Play Sequentially checkbox, grouped workout sessions, workout routine timer, sequential playback not working | `/assets/blog/voice-rep-counter-play-sequentially-voice.webp` | 2026-12-16 |
+| 9 | [`workout-plans-for-personal-trainers`](src/content/blog/workout-plans-for-personal-trainers.md) | Workout Plans for Personal Trainers: Share Rep and Rest Routines | *How can a personal trainer prepare and share a rep/rest routine with clients?* (audience-specific sharing) | personal trainer workout plan | workout plans for personal trainers, share workout routine, gym workout routine, JSON session backup, coach client routine | `/assets/blog/voice-rep-counter-personal-trainer-workout-plans.webp` | 2026-12-30 |
 
 ### Italian (`locale: it`)
 
@@ -39,8 +40,9 @@ Content ledger for the Voice Rep Counter blog. **Check this file before writing 
 | 3 | [`contatore-ripetizioni-vocale`](src/content/blog/contatore-ripetizioni-vocale.md) | Contatore di ripetizioni vocale: 5 esempi per allenarti | *Quali sessioni posso creare con un contatore di ripetizioni vocale?* | contatore ripetizioni vocale | `voice-counter-app-for-workouts` | 2026-12-03 |
 | 4 | [`intervallo-conteggio-ripetizioni`](src/content/blog/intervallo-conteggio-ripetizioni.md) | Come scegliere l’intervallo giusto per contare le ripetizioni | *Quanti secondi impostare tra i numeri del conteggio vocale?* | intervallo conteggio ripetizioni | `rep-counting-interval` | 2026-12-13 |
 | 5 | [`come-attivare-riproduzione-sequenziale`](src/content/blog/come-attivare-riproduzione-sequenziale.md) | Come attivare la riproduzione sequenziale in Voice Rep Counter | *Dov’è l’opzione Play Sequentially e come riproduco le sessioni in ordine?* | come attivare la riproduzione sequenziale | `enable-sequential-playback` | 2026-12-16 |
+| 6 | [`schede-allenamento-personal-trainer`](src/content/blog/schede-allenamento-personal-trainer.md) | Schede di allenamento per personal trainer: serie, pause e routine condivise | *Come può un personal trainer preparare e condividere una routine di ripetizioni e recuperi?* | schede allenamento personal trainer | `workout-plans-for-personal-trainers` | 2026-12-30 |
 
-> IT posts are translations of EN posts (shared `translationKey`): IT 1 ↔ EN 1, IT 2 ↔ EN 4, IT 3 ↔ EN 6, IT 4 ↔ EN 7, IT 5 ↔ EN 8. Keep them aligned when the EN post changes. A translated pair counts as **one** intent, served in two languages — never as two separate articles in the plan.
+> IT posts are translations of EN posts (shared `translationKey`): IT 1 ↔ EN 1, IT 2 ↔ EN 4, IT 3 ↔ EN 6, IT 4 ↔ EN 7, IT 5 ↔ EN 8, IT 6 ↔ EN 9. Keep them aligned when the EN post changes. A translated pair counts as **one** intent, served in two languages — never as two separate articles in the plan.
 
 ---
 
@@ -66,6 +68,7 @@ Every indexable page owns **one** search intent. The keyword column is where tha
 | `/blog/voice-counter-app-for-workouts/` | Setup catalogue: what to build in the app across exercise types | voice counter app for workouts, app setups for push-ups/squats/rest/plank | the *why* of pacing, rest-duration science, single-exercise deep dive (owners: blog 1, 3) |
 | `/blog/rep-counting-interval/` | Choosing the seconds between spoken counts | rep counting interval, how many seconds between reps | setup catalogue (blog 6), rest duration (blog 3), single-exercise walkthroughs (blog 1, `/exercises/*`) |
 | `/blog/how-to-enable-sequential-playback/` | Enabling Play Sequentially and choosing playback scope | how to enable sequential playback, play sessions in order | circuit programming (blog 2), session creation (blog 6), feature overview (`/features/sequential-workouts/`) |
+| `/blog/workout-plans-for-personal-trainers/` | Trainer-facing routine preparation and manual JSON template sharing | personal trainer workout plan, share workout routine | general session catalogue (blog 6), circuit structure (blog 2), generic "reusable routine" apps (section 3, item 3) |
 
 **Overlap that is fine:** "voice rep counter app", "spoken rep timer", "hands-free workout", "rest timer" can appear in many posts. Those are supporting phrases.
 
@@ -84,11 +87,12 @@ Each idea owns an intent that no page currently answers. Priority is provisional
 | 3 | Grouped / reusable routines | *How do I organise exercises into reusable routines?* | reusable workout routine app | Organisation intent, distinct from circuit structure (blog 2) and sequential playback (`/features/sequential-workouts/`) |
 | 4 | Workout history: save, review, backup | *How do I save and review past sessions?* | workout history app | Local history feature; no page owns it |
 | 5 | IT localisations of 1–4 | Italian counterparts | — | Publish as pairs with their own `translationKey` |
+| — | ~~Personal-trainer workout plans / sharing routines~~ | published as EN 9 / IT 6 | — | Trainer sharing via JSON session backups is owned; do not publish a second "share a routine" post |
 | — | ~~Rep counting interval~~ | published as EN 7 / IT 4 | — | Do not revise into a second "how many seconds" post; edit EN 7 instead |
 | — | ~~Timed holds (plank, wall sit)~~ | merged into blog #6, setup 4 | — | A standalone post would now compete with blog #6; only revive it with a clearly different intent (e.g. wall-sit programming) |
 | — | ~~Screen-off counting / offline / privacy~~ | held | — | Covered by FAQ sections in existing posts until a dedicated page is justified by real query data |
 
-**Intents already taken — do not create another page for these:** hands-free counting basics, voice counter app setup catalogue (push-ups / squats / rest / plank / circuit), rep counting interval selection, enabling sequential playback (Play Sequentially), push-up cadence, rest duration between sets, voice timer vs automatic detection, bodyweight circuit structure.
+**Intents already taken — do not create another page for these:** hands-free counting basics, voice counter app setup catalogue (push-ups / squats / rest / plank / circuit), rep counting interval selection, enabling sequential playback (Play Sequentially), personal-trainer workout plans and JSON template sharing, push-up cadence, rest duration between sets, voice timer vs automatic detection, bodyweight circuit structure.
 
 ---
 

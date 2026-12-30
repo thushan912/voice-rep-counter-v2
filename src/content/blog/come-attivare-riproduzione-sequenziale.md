@@ -12,6 +12,7 @@ draft: false
 translationKey: 'enable-sequential-playback'
 related:
   - 'contatore-ripetizioni-vocale'
+  - 'schede-allenamento-personal-trainer'
   - 'intervallo-conteggio-ripetizioni'
 ---
 
@@ -73,7 +74,7 @@ Esempio di sequenza in un unico gruppo:
 | 3 | Squat | 12 conteggi vocali, intervallo di 4 secondi |
 | 4 | Recupero | Rest Timer di 60 secondi |
 
-Per riprodurre solo questa categoria, tocca il **▶ del gruppo**. Per conoscere meglio l'organizzazione delle sessioni, consulta le pagine dedicate alle [sessioni personalizzate](/it/features/custom-sessions/) e agli [allenamenti in sequenza](/it/features/sequential-workouts/).
+Per riprodurre solo questa categoria, tocca il **▶ del gruppo**. Per conoscere meglio l'organizzazione delle sessioni, consulta le pagine dedicate alle [sessioni personalizzate](/it/features/custom-sessions/) e agli [allenamenti in sequenza](/it/features/sequential-workouts/). Se prepari routine per i tuoi clienti, leggi [schede di allenamento per personal trainer](/it/blog/schede-allenamento-personal-trainer/).
 
 Voice Rep Counter pronuncia i numeri agli intervalli impostati: **non rileva fisicamente le ripetizioni**. Il passaggio alla sessione successiva dipende dai contatori e timer configurati, non dal riconoscimento del movimento.
 
